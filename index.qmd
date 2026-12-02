@@ -24,7 +24,7 @@ Am Ende des Workshops können Sie …
 5.  die Einheit auf dem eigenen Rechner rendern und auf Wunsch **veröffentlichen**.
 :::
 
-Im Workshop bauen Sie eine eigene interaktive Lehreinheit, und zwar vom ersten Block an mit KI: Sie arbeiten in einer Vorlage, in der Ordner, Platzhalter für Bilder und Spiele und der Rahmen der Einheit schon angelegt sind. Die KI programmiert die Lernspiele, Sie entscheiden über Inhalte und Didaktik. Damit die gemeinsame Zeit dem Bauen gehört und nicht dem Installieren, richten Sie die Werkzeuge vorher zu Hause ein. Wie das geht, steht in [Teil 0](parts/00-vorbereitung.qmd).
+Im Workshop bauen Sie eine eigene interaktive Lehreinheit, und zwar vom ersten Block an mit KI: Sie arbeiten in einer Vorlage, in der Ordner, Platzhalter für Bilder und Spiele und der Rahmen der Einheit schon angelegt sind. Die KI programmiert die Lernspiele, Sie entscheiden über Inhalte und Didaktik. Wie Sie die Werkzeuge installieren und testen, steht in [Teil 0](parts/00-vorbereitung.qmd).
 
 ## Der Workflow auf einen Blick
 
@@ -58,7 +58,7 @@ Der Workshop beginnt mit einem Lernspiel, das schon im ersten Block in Ihrer eig
 
 | Teil | Inhalt | Kapitel |
 |------------------|------------------------------|------------|
-| **Teil 0 — Vorbereitung zu Hause** | vor dem Workshop: Werkzeuge installieren, Starter-Vorlage einmal rendern (Selbsttest), Rohmaterial sammeln | [0](parts/00-vorbereitung.qmd), [Galerie](parts/galerie.qmd), [Best Practice](parts/best-practice.qmd) |
+| **Teil 0 — Vorbereitung** | Werkzeuge installieren, Starter-Vorlage einmal rendern (Selbsttest), Rohmaterial sammeln | [0](parts/00-vorbereitung.qmd), [Galerie](parts/galerie.qmd), [Best Practice](parts/best-practice.qmd) |
 | **Block 1 — Das erste Spiel** | Vorlage öffnen, Grundbegriffe per Multiple Choice sammeln, Memory bauen lassen und einbauen | [Block 1](parts/w1-erstes-spiel.qmd) |
 | **Block 2 — Was wirkt?** | Fünf Prinzipien und eine Palette von Interaktionstypen; KI schlägt passende Interaktionen vor | [Block 2](parts/w2-interaktionstypen.qmd) |
 | **Block 3 — Die Einheit rahmen** | Szene, Vorab-Check, Lernziele, Kernaussagen und Lernfragen per KI | [Block 3](parts/w4-lehreinheit.qmd) |
@@ -89,7 +89,7 @@ Jeder Block und jedes Kapitel öffnet mit einem Lernziel-Kasten („Was Sie nach
 ::: benchmark-card
 ### Teil 0 — Vorbereitung
 
-Was Sie vor dem Workshop installieren und testen, und was Sie mitbringen.
+Was Sie installieren und testen, und was Sie mitbringen.
 
 [Zum Quick-Start →](parts/00-vorbereitung.qmd)
 :::

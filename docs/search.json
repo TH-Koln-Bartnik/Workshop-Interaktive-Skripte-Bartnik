@@ -4,7 +4,7 @@
     "href": "index.html",
     "title": "Interaktive Skripte mit KI erstellen",
     "section": "",
-    "text": "Ziele des Workshops\nAm Ende des Workshops können Sie …\nIm Workshop bauen Sie eine eigene interaktive Lehreinheit, und zwar vom ersten Block an mit KI: Sie arbeiten in einer Vorlage, in der Ordner, Platzhalter für Bilder und Spiele und der Rahmen der Einheit schon angelegt sind. Die KI programmiert die Lernspiele, Sie entscheiden über Inhalte und Didaktik. Damit die gemeinsame Zeit dem Bauen gehört und nicht dem Installieren, richten Sie die Werkzeuge vorher zu Hause ein. Wie das geht, steht in Teil 0.",
+    "text": "Ziele des Workshops\nAm Ende des Workshops können Sie …\nIm Workshop bauen Sie eine eigene interaktive Lehreinheit, und zwar vom ersten Block an mit KI: Sie arbeiten in einer Vorlage, in der Ordner, Platzhalter für Bilder und Spiele und der Rahmen der Einheit schon angelegt sind. Die KI programmiert die Lernspiele, Sie entscheiden über Inhalte und Didaktik. Wie Sie die Werkzeuge installieren und testen, steht in Teil 0.",
     "crumbs": [
       "<span class='chapter-number'>1</span>  <span class='chapter-title'>Willkommen</span>"
     ]
@@ -34,7 +34,7 @@
     "href": "index.html#wie-sie-dieses-skript-benutzen",
     "title": "Interaktive Skripte mit KI erstellen",
     "section": "Wie Sie dieses Skript benutzen",
-    "text": "Wie Sie dieses Skript benutzen\nJeder Block und jedes Kapitel öffnet mit einem Lernziel-Kasten („Was Sie nach diesem Block können“), gefolgt von der eigentlichen Übung. Dazwischen steht so wenig Text wie möglich. Am Ende jedes Kapitels finden Sie einen Kasten „Was, wenn …“ mit den häufigsten Stolpersteinen und einen fertigen Tutor-Prompt zum Kopieren. Die Lernziele und Übungen sind aufeinander abgestimmt, wie es Constructive Alignment verlangt (Biggs & Tang, 2011); die interaktiven Elemente haben einen lerntheoretischen Grund, keinen dekorativen (Mayer, 2021).\n\n\nTeil 0 — Vorbereitung\nWas Sie vor dem Workshop installieren und testen, und was Sie mitbringen.\nZum Quick-Start →\n\n\nGalerie\nWas mit KI-Unterstützung möglich wird: Begriffsspiel, Prozesslinie, Fall-Teaser, Colab-Arbeitsblatt, Lern-Song, Vokabel-App, zwei Beispiele von Ethan Mollick sowie ein interaktiver Aufsatz und ein virtuelles Experiment.\nZur Galerie →\n\n\nBest-Practice Beispiele\nSimulationen, virtuelle Experimente, Animationen und interaktive Aufsätze anderer Autorinnen und Autoren, von PhET über eine Elektronik-Werkbank und ein Quanten-Lernspiel bis zu Chatbots, die selbst Grafiken bauen.\nZu den Beispielen →\n\n\nWorkshop — Block 1\nDas erste Spiel: Grundbegriffe Ihres Fachs per KI sammeln, ein Memory bauen lassen und in die Vorlage einbauen.\nZu Block 1 →\n\n\n\n\n\n\n\n\nTippKI-Tutor für Fragen zwischendurch\n\n\n\nWenn bei der Installation oder im Workshop etwas hakt, beschreiben Sie dem Tutor, was Sie getan haben und was Sie sehen (gern mit Screenshot der Fehlermeldung).\nTutor öffnen — „Interaktive Skripte“ →\n\n\n\n\n\n\n\n\nHinweisTransparenzhinweis zur KI-Nutzung\n\n\n\nBei der Erstellung dieses Skriptes wurde Claude (Opus 4.7 und Opus 5.5, Claude Cowork) zur Aufwertung der Inhalte (speziell für Beispiele und Interaktionen), als Reviewer (speziell Sprach- und Konsistenzchecks) und zur Gestaltung des Layouts genutzt. Alle Inhalte wurden von Roman Bartnik geprüft, überarbeitet und verantwortet.",
+    "text": "Wie Sie dieses Skript benutzen\nJeder Block und jedes Kapitel öffnet mit einem Lernziel-Kasten („Was Sie nach diesem Block können“), gefolgt von der eigentlichen Übung. Dazwischen steht so wenig Text wie möglich. Am Ende jedes Kapitels finden Sie einen Kasten „Was, wenn …“ mit den häufigsten Stolpersteinen und einen fertigen Tutor-Prompt zum Kopieren. Die Lernziele und Übungen sind aufeinander abgestimmt, wie es Constructive Alignment verlangt (Biggs & Tang, 2011); die interaktiven Elemente haben einen lerntheoretischen Grund, keinen dekorativen (Mayer, 2021).\n\n\nTeil 0 — Vorbereitung\nWas Sie installieren und testen, und was Sie mitbringen.\nZum Quick-Start →\n\n\nGalerie\nWas mit KI-Unterstützung möglich wird: Begriffsspiel, Prozesslinie, Fall-Teaser, Colab-Arbeitsblatt, Lern-Song, Vokabel-App, zwei Beispiele von Ethan Mollick sowie ein interaktiver Aufsatz und ein virtuelles Experiment.\nZur Galerie →\n\n\nBest-Practice Beispiele\nSimulationen, virtuelle Experimente, Animationen und interaktive Aufsätze anderer Autorinnen und Autoren, von PhET über eine Elektronik-Werkbank und ein Quanten-Lernspiel bis zu Chatbots, die selbst Grafiken bauen.\nZu den Beispielen →\n\n\nWorkshop — Block 1\nDas erste Spiel: Grundbegriffe Ihres Fachs per KI sammeln, ein Memory bauen lassen und in die Vorlage einbauen.\nZu Block 1 →\n\n\n\n\n\n\n\n\nTippKI-Tutor für Fragen zwischendurch\n\n\n\nWenn bei der Installation oder im Workshop etwas hakt, beschreiben Sie dem Tutor, was Sie getan haben und was Sie sehen (gern mit Screenshot der Fehlermeldung).\nTutor öffnen — „Interaktive Skripte“ →\n\n\n\n\n\n\n\n\nHinweisTransparenzhinweis zur KI-Nutzung\n\n\n\nBei der Erstellung dieses Skriptes wurde Claude (Opus 4.7 und Opus 5.5, Claude Cowork) zur Aufwertung der Inhalte (speziell für Beispiele und Interaktionen), als Reviewer (speziell Sprach- und Konsistenzchecks) und zur Gestaltung des Layouts genutzt. Alle Inhalte wurden von Roman Bartnik geprüft, überarbeitet und verantwortet.",
     "crumbs": [
       "<span class='chapter-number'>1</span>  <span class='chapter-title'>Willkommen</span>"
     ]
@@ -52,100 +52,100 @@
   {
     "objectID": "parts/00-vorbereitung.html",
     "href": "parts/00-vorbereitung.html",
-    "title": "0 — Quick-Start: Vorbereitung zu Hause",
+    "title": "0 — Quick-Start: die Werkzeuge einrichten",
     "section": "",
-    "text": "Was Sie bis zum Präsenz-Workshop erledigen\nSie installieren sechs Werkzeuge, testen jedes einmal kurz, bestehen den Selbsttest mit drei Häkchen und packen Ihr Rohmaterial zusammen. Planen Sie dafür zwei bis drei Stunden mit stabiler Internetverbindung ein, gern auf zwei Abende verteilt. Wer mit einem fertig eingerichteten Laptop kommt, verbringt den Workshop mit Schreiben und Gestalten statt mit Installationsdialogen.",
+    "text": "Was Sie in diesem Teil erledigen\nSie installieren sechs Werkzeuge, testen jedes einmal kurz, bestehen den Selbsttest mit drei Häkchen und legen Ihr Rohmaterial bereit. Für die Installation brauchen Sie eine stabile Internetverbindung.",
     "crumbs": [
-      "Teil 0 — Vorbereitung zu Hause",
-      "<span class='chapter-number'>2</span>  <span class='chapter-title'>0 — Quick-Start: Vorbereitung zu Hause</span>"
+      "Teil 0 — Vorbereitung",
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>0 — Quick-Start: die Werkzeuge einrichten</span>"
     ]
   },
   {
     "objectID": "parts/00-vorbereitung.html#die-werkstatt-im-überblick",
     "href": "parts/00-vorbereitung.html#die-werkstatt-im-überblick",
-    "title": "0 — Quick-Start: Vorbereitung zu Hause",
+    "title": "0 — Quick-Start: die Werkzeuge einrichten",
     "section": "Die Werkstatt im Überblick",
     "text": "Die Werkstatt im Überblick\nEin Online-Skript entsteht wie ein Buch in einer kleinen Werkstatt. RStudio ist die Werkbank, an der Sie schreiben. Quarto ist die Druckerei, die aus Ihren Textdateien eine fertige Webseite setzt. Zotero ist der Bibliothekskatalog, aus dem die Zitate und die Literaturliste automatisch kommen. GitHub ist Archiv und Schaufenster zugleich: Es bewahrt jede Fassung Ihres Skripts auf und stellt die aktuelle ins Netz. Claude Desktop schließlich ist die studentische Hilfskraft, die direkt in Ihrem Projektordner mitarbeitet, wenn Sie ihr einen präzisen Auftrag geben.\n\n\n\n\n\n\nQuarto kommt aus der Buchdruckerei: Ein Bogen, der zweimal gefaltet wird, ergibt vier Blätter, lateinisch in quarto („in Vierteln”, von quartus, der Vierte). Der Name verspricht, was das Werkzeug tut: aus Rohtext ein gesetztes Buch machen.",
     "crumbs": [
-      "Teil 0 — Vorbereitung zu Hause",
-      "<span class='chapter-number'>2</span>  <span class='chapter-title'>0 — Quick-Start: Vorbereitung zu Hause</span>"
+      "Teil 0 — Vorbereitung",
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>0 — Quick-Start: die Werkzeuge einrichten</span>"
     ]
   },
   {
     "objectID": "parts/00-vorbereitung.html#checkliste",
     "href": "parts/00-vorbereitung.html#checkliste",
-    "title": "0 — Quick-Start: Vorbereitung zu Hause",
+    "title": "0 — Quick-Start: die Werkzeuge einrichten",
     "section": "Checkliste",
     "text": "Checkliste\n\n\n\n\nWerkzeug\nWofür\nDownload\nLäuft, wenn …\n\n\n\n\n☐\nR\nRechenmaschine im Hintergrund, die RStudio braucht\nhttps://cran.r-project.org/\ndie Installation ohne Fehlermeldung durchläuft\n\n\n☐\nRStudio Desktop\nWerkbank: Editor, Dateien, Vorschau in einem Fenster\nhttps://posit.co/download/rstudio-desktop/\nRStudio startet und unten links die Console zeigt\n\n\n☐\nQuarto\nDruckerei: macht aus .qmd-Dateien eine Webseite\nhttps://quarto.org/docs/get-started/\nim RStudio-Terminal quarto --version eine Versionsnummer liefert\n\n\n☐\nZotero + Better BibTeX\nLiteraturverwaltung, Zitate per Kürzel\nhttps://www.zotero.org/download/ und https://retorque.re/zotero-better-bibtex/installation/\nin Zotero unter Werkzeuge → Plugins „Better BibTeX” erscheint\n\n\n☐\nGitHub-Konto + GitHub Desktop\nVersionsarchiv und Veröffentlichung\nhttps://github.com/signup und https://desktop.github.com/\nSie in GitHub Desktop mit Ihrem Konto angemeldet sind\n\n\n☐\nClaude Desktop (empfohlen)\nagentische KI, die in Ihrem Projektordner mitarbeitet\nhttps://claude.com/download\nim Cowork-Bereich ein Testordner verbunden ist\n\n\n\nInstallieren Sie in dieser Reihenfolge: R vor RStudio, weil RStudio beim ersten Start nach R sucht.\n\n\n\n\n\n\nWarnungDienstrechner ohne Administratorrechte\n\n\n\nAuf verwalteten Hochschulrechnern dürfen Sie oft keine Software selbst installieren. Klären Sie das frühzeitig mit Ihrer IT (oft über ein Softwarecenter oder ein Self-Service-Portal lösbar) oder bringen Sie ein privates Gerät mit, auf dem Sie installieren dürfen.",
     "crumbs": [
-      "Teil 0 — Vorbereitung zu Hause",
-      "<span class='chapter-number'>2</span>  <span class='chapter-title'>0 — Quick-Start: Vorbereitung zu Hause</span>"
+      "Teil 0 — Vorbereitung",
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>0 — Quick-Start: die Werkzeuge einrichten</span>"
     ]
   },
   {
     "objectID": "parts/00-vorbereitung.html#schritt-für-schritt",
     "href": "parts/00-vorbereitung.html#schritt-für-schritt",
-    "title": "0 — Quick-Start: Vorbereitung zu Hause",
+    "title": "0 — Quick-Start: die Werkzeuge einrichten",
     "section": "Schritt für Schritt",
     "text": "Schritt für Schritt\n\n1. R und RStudio\nR ist eine Programmiersprache für Statistik; Sie werden sie im Workshop kaum direkt benutzen, aber RStudio braucht sie als Motor. Auf https://cran.r-project.org/ wählen Sie Ihr Betriebssystem (unter Windows: Download R for Windows → base) und installieren mit den Voreinstellungen. Danach laden Sie RStudio Desktop von https://posit.co/download/rstudio-desktop/ und installieren es ebenso.\nTest: RStudio öffnen. Links unten sehen Sie die Console mit einer Begrüßung von R. Daneben liegt der Reiter Terminal, das Textfenster, in dem man dem Computer Befehle eintippt.\n\n\n2. Quarto\nRStudio bringt bereits eine Quarto-Version mit. Die eigenständige Installation von https://quarto.org/docs/get-started/ sorgt dafür, dass der Befehl quarto auch im Terminal funktioniert, was im Workshop die Arbeit vereinfacht.\nTest: In RStudio den Reiter Terminal öffnen und eingeben:\nquarto --version\nErscheint eine Versionsnummer, ist die Druckerei betriebsbereit.\n\n\n3. Zotero und Better BibTeX\nZotero sammelt Ihre Literatur; Better BibTeX vergibt jedem Titel ein stabiles Kürzel (etwa mayer2021), über das Quarto später zitiert. Installieren Sie Zotero von https://www.zotero.org/download/. Laden Sie dann die Better-BibTeX-Datei (Endung .xpi) von der Installationsseite herunter und spielen Sie sie in Zotero über Werkzeuge → Plugins → Zahnrad → Plugin aus Datei installieren ein.\nTest: Zotero neu starten. Unter Werkzeuge → Plugins steht „Better BibTeX”. Legen Sie schon jetzt eine Sammlung mit fünf bis zehn Titeln zum Thema Ihres Skripts an (siehe Mitbringen).\n\n\n4. GitHub-Konto und GitHub Desktop\nGitHub ist ein Archiv für Projektordner, das jede gespeicherte Fassung aufhebt, und zugleich ein kostenloser Webspace (GitHub Pages), auf dem Ihr Skript öffentlich erreichbar wird. GitHub Desktop ist das Programm, mit dem Sie das ohne Befehlszeile bedienen.\nLegen Sie auf https://github.com/signup ein Konto an. Wählen Sie einen Benutzernamen, den Sie gern in einer Webadresse sehen: Er wird Teil der Adresse Ihres Skripts (https://IHR-NAME.github.io/...). GitHub verlangt in der Regel eine Zwei-Faktor-Anmeldung; halten Sie dafür Ihr Smartphone bereit. Installieren Sie anschließend GitHub Desktop von https://desktop.github.com/ und melden Sie sich dort mit dem neuen Konto an.\nTest: GitHub Desktop zeigt oben links Ihren Benutzernamen.\n\n\n5. Claude Desktop (empfohlen)\nDer Chat im Browser beantwortet Fragen und liefert Text zum Kopieren. Agentische KI geht einen Schritt weiter: Sie liest und schreibt selbst Dateien in einem Ordner, den Sie freigeben, rendert, findet Fehler und korrigiert sie. Das gleicht einer Hilfskraft, die an Ihrem Schreibtisch sitzt, statt Ihnen Zettel durch die Tür zu reichen. Für den Workshop empfehle ich Claude Desktop mit dem Bereich Cowork: Er arbeitet ohne Befehlszeile, zeigt vor jedem Schritt seinen Plan und wartet auf Ihre Freigabe.\nLaden Sie die App von https://claude.com/download (Windows und macOS), installieren Sie sie und melden Sie sich an. Chat ist in allen Tarifen nutzbar; Cowork setzt einen bezahlten Tarif voraus (Pro oder höher, auch Team und Enterprise) (Anthropic, o. J.).\nTest: Legen Sie einen leeren Ordner cowork-test an. In Claude Desktop oben auf Cowork wechseln, den Ordner verbinden und einen harmlosen Auftrag geben, etwa:\n\n„Lege in diesem Ordner eine Datei notizen.md an und schreibe drei Ideen hinein, welche interaktiven Elemente in einem Skript zu meinem Fach sinnvoll wären.”\n\nErscheint die Datei im Ordner, ist alles bereit.\n\n\n\n\n\n\nHinweisAlternative: ChatGPT Codex\n\n\n\n\n\nWer lieber bei OpenAI bleibt, installiert die Codex-App (Windows und macOS) von https://developers.openai.com/codex/app; unter Windows läuft der Download über den Microsoft Store. Codex ist in allen ChatGPT-Tarifen enthalten. Nach der Anmeldung wählen Sie einen Projektordner und den Modus Local, damit Codex auf Ihrem Rechner arbeitet (OpenAI, o. J.). Codex ist stärker auf Programmierende zugeschnitten; für Lehrende ohne IT-Hintergrund ist Cowork der sanftere Einstieg.\n\n\n\n\n\n\n\n\n\nWarnungSicherheitsregeln für agentische KI\n\n\n\nGeben Sie nur Ordner frei, die nichts Sensibles enthalten: keine Prüfungsunterlagen mit Namen, keine Personalakten, keine Passwörter oder Zugangsschlüssel. Behandeln Sie die KI wie eine Hilfskraft mit Schreibrechten: enger Auftrag („Ändere nichts außer …“, „Lösche keine Dateien”), danach Ergebnis prüfen, dann erst übernehmen. Commits und Veröffentlichung machen Sie selbst über GitHub Desktop; so bleibt jede Fassung wiederherstellbar.",
     "crumbs": [
-      "Teil 0 — Vorbereitung zu Hause",
-      "<span class='chapter-number'>2</span>  <span class='chapter-title'>0 — Quick-Start: Vorbereitung zu Hause</span>"
+      "Teil 0 — Vorbereitung",
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>0 — Quick-Start: die Werkzeuge einrichten</span>"
     ]
   },
   {
     "objectID": "parts/00-vorbereitung.html#generalprobe-die-starter-vorlage-rendern",
     "href": "parts/00-vorbereitung.html#generalprobe-die-starter-vorlage-rendern",
-    "title": "0 — Quick-Start: Vorbereitung zu Hause",
+    "title": "0 — Quick-Start: die Werkzeuge einrichten",
     "section": "Generalprobe: die Starter-Vorlage rendern",
-    "text": "Generalprobe: die Starter-Vorlage rendern\nWenn alle Werkzeuge installiert sind, prüft eine kurze Generalprobe, ob sie zusammenspielen. Sie arbeiten dabei schon mit der Vorlage, in der Sie im Workshop Ihre Lehreinheit bauen.\n\nStarter-Vorlage herunterladen (ZIP) und entpacken, am besten in einen Ordner ohne Leerzeichen und Umlaute im Pfad, etwa Dokumente/skripte/.\nIn RStudio: File → Open Project… → die Datei starter-lehreinheit.Rproj im entpackten Ordner wählen.\nIm Reiter Terminal eingeben: quarto preview\nEin Browserfenster öffnet sich mit der Beispiel-Lehreinheit „Lernen mit Tests“. Klicken Sie im Memory zwei Karten an. Strg+C im Terminal beendet die Vorschau.\n\nSehen Sie die Lehreinheit mit Memory, Zuordnungsspiel und Lern-Check im Browser, ist Ihre Werkstatt einsatzbereit. Bringen Sie den Ordner mit in den Workshop.",
+    "text": "Generalprobe: die Starter-Vorlage rendern\nWenn alle Werkzeuge installiert sind, prüft eine kurze Generalprobe, ob sie zusammenspielen. Sie arbeiten dabei schon mit der Vorlage, in der Sie im Workshop Ihre Lehreinheit bauen.\n\nStarter-Vorlage herunterladen (ZIP) und entpacken, am besten in einen Ordner ohne Leerzeichen und Umlaute im Pfad, etwa Dokumente/skripte/.\nIn RStudio: File → Open Project… → die Datei starter-lehreinheit.Rproj im entpackten Ordner wählen.\nIm Reiter Terminal eingeben: quarto preview\nEin Browserfenster öffnet sich mit der Beispiel-Lehreinheit „Lernen mit Tests“. Klicken Sie im Memory zwei Karten an. Strg+C im Terminal beendet die Vorschau.\n\nSehen Sie die Lehreinheit mit Memory, Zuordnungsspiel und Lern-Check im Browser, ist Ihre Werkstatt einsatzbereit. In diesem Ordner bauen Sie im Workshop Ihre Lehreinheit.",
     "crumbs": [
-      "Teil 0 — Vorbereitung zu Hause",
-      "<span class='chapter-number'>2</span>  <span class='chapter-title'>0 — Quick-Start: Vorbereitung zu Hause</span>"
+      "Teil 0 — Vorbereitung",
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>0 — Quick-Start: die Werkzeuge einrichten</span>"
     ]
   },
   {
     "objectID": "parts/00-vorbereitung.html#selbsttest",
     "href": "parts/00-vorbereitung.html#selbsttest",
-    "title": "0 — Quick-Start: Vorbereitung zu Hause",
+    "title": "0 — Quick-Start: die Werkzeuge einrichten",
     "section": "Selbsttest: drei Häkchen",
-    "text": "Selbsttest: drei Häkchen\nDie Checkliste oben prüft jedes Werkzeug einzeln. Der Selbsttest prüft die drei Übergaben zwischen ihnen, an denen es im Workshop sonst am häufigsten hakt. Wie bei einer Staffel genügt es nicht, dass jede Läuferin schnell ist; der Stab muss auch übergeben werden.\n\n\n\n\n\n\n\n\n\n\nÜbergabe\nSo prüfen Sie es\nBestanden, wenn …\n\n\n\n\n☐\nRendern klappt (RStudio → Quarto → Browser)\ndie Generalprobe oben\ndie Beispiel-Lehreinheit im Browser erscheint und das Memory reagiert\n\n\n☐\nZotero-Export klappt (Zotero → Better BibTeX → Datei)\nIhre Sammlung rechtsklicken → Sammlung exportieren… → Format Better BibTeX → Speichern als references.bib in den Ordner der Starter-Vorlage\nSie die Datei in RStudio öffnen und Einträge sehen, die mit @article{ oder @book{ beginnen\n\n\n☐\nGitHub-Anmeldung klappt (GitHub Desktop → github.com)\nin GitHub Desktop File → Options → Accounts\ndort Ihr Benutzername mit Profilbild steht\n\n\n\nSind alle drei Häkchen gesetzt, beginnt der Workshop für Sie mit dem kurzen Setup-Check in Block 1 statt mit einer Installation. Fehlt eines, ist das kein Beinbruch: Notieren Sie, wo es hängt (siehe Wenn etwas hakt).",
+    "text": "Selbsttest: drei Häkchen\nDie Checkliste oben prüft jedes Werkzeug einzeln. Der Selbsttest prüft die drei Übergaben zwischen ihnen, an denen es im Workshop sonst am häufigsten hakt. Wie bei einer Staffel genügt es nicht, dass jede Läuferin schnell ist; der Stab muss auch übergeben werden.\n\n\n\n\n\n\n\n\n\n\nÜbergabe\nSo prüfen Sie es\nBestanden, wenn …\n\n\n\n\n☐\nRendern klappt (RStudio → Quarto → Browser)\ndie Generalprobe oben\ndie Beispiel-Lehreinheit im Browser erscheint und das Memory reagiert\n\n\n☐\nZotero-Export klappt (Zotero → Better BibTeX → Datei)\nIhre Sammlung rechtsklicken → Sammlung exportieren… → Format Better BibTeX → Speichern als references.bib in den Ordner der Starter-Vorlage\nSie die Datei in RStudio öffnen und Einträge sehen, die mit @article{ oder @book{ beginnen\n\n\n☐\nGitHub-Anmeldung klappt (GitHub Desktop → github.com)\nin GitHub Desktop File → Options → Accounts\ndort Ihr Benutzername mit Profilbild steht\n\n\n\nSind alle drei Häkchen gesetzt, ist Ihr Laptop bereit für den Setup-Check in Block 1. Fehlt eines, ist das kein Beinbruch: Notieren Sie, wo es hängt (siehe Wenn etwas hakt).",
     "crumbs": [
-      "Teil 0 — Vorbereitung zu Hause",
-      "<span class='chapter-number'>2</span>  <span class='chapter-title'>0 — Quick-Start: Vorbereitung zu Hause</span>"
+      "Teil 0 — Vorbereitung",
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>0 — Quick-Start: die Werkzeuge einrichten</span>"
     ]
   },
   {
     "objectID": "parts/00-vorbereitung.html#mitbringen",
     "href": "parts/00-vorbereitung.html#mitbringen",
-    "title": "0 — Quick-Start: Vorbereitung zu Hause",
+    "title": "0 — Quick-Start: die Werkzeuge einrichten",
     "section": "Was Sie in den Workshop mitbringen",
-    "text": "Was Sie in den Workshop mitbringen\n\n\n\n\n\n\nTippTechnik\n\n\n\n\nLaptop mit Netzteil, alle sechs Häkchen der Checkliste und alle drei des Selbsttests gesetzt\nZugangsdaten: GitHub (plus Smartphone für die Zwei-Faktor-Anmeldung), Claude oder ChatGPT, Zotero-Konto falls vorhanden\nKopfhörer, falls Sie Video- und Audiobeispiele anhören möchten\n\n\n\n\n\n\n\n\n\nTippRohmaterial für Ihre Lehreinheit\n\n\n\n\nEin Thema für eine Lehreinheit von etwa 30 Minuten Lernzeit, mit einem Lernziel und einer typischen Fehlvorstellung Ihrer Studierenden („Viele denken, dass …“)\nMaterial, aus dem die KI arbeiten darf: Folien als PDF, ein Skriptkapitel oder eine Begriffsliste, die Sie veröffentlichen dürfen. Es kommt in den Ordner material/ der Vorlage.\nZwei bis drei Bilder (eigene Fotos, Grafiken oder Abbildungen mit klarer Lizenz)\nFünf bis zehn Literaturangaben in einer Zotero-Sammlung\n\n\n\nWer kein eigenes Material mitbringt, arbeitet mit einem vorbereiteten Beispielthema zum wissenschaftlichen Arbeiten. Die technischen Schritte sind identisch. Wer mag, liest Block 2 schon zu Hause; das spart im Workshop Zeit für das Bauen.",
+    "text": "Was Sie in den Workshop mitbringen\n\n\n\n\n\n\nTippTechnik\n\n\n\n\nLaptop mit Netzteil\nZugangsdaten: GitHub (plus Smartphone für die Zwei-Faktor-Anmeldung), Claude oder ChatGPT, Zotero-Konto falls vorhanden\nKopfhörer, falls Sie Video- und Audiobeispiele anhören möchten\n\n\n\n\n\n\n\n\n\nTippRohmaterial für Ihre Lehreinheit\n\n\n\n\nEin Thema für eine Lehreinheit von etwa 30 Minuten Lernzeit, mit einem Lernziel und einer typischen Fehlvorstellung Ihrer Studierenden („Viele denken, dass …“)\nMaterial, aus dem die KI arbeiten darf: Folien als PDF, ein Skriptkapitel oder eine Begriffsliste, die Sie veröffentlichen dürfen. Es kommt in den Ordner material/ der Vorlage.\nZwei bis drei Bilder (eigene Fotos, Grafiken oder Abbildungen mit klarer Lizenz)\nFünf bis zehn Literaturangaben in einer Zotero-Sammlung\n\n\n\nWer kein eigenes Material mitbringt, arbeitet mit einem vorbereiteten Beispielthema zum wissenschaftlichen Arbeiten. Die technischen Schritte sind identisch.",
     "crumbs": [
-      "Teil 0 — Vorbereitung zu Hause",
-      "<span class='chapter-number'>2</span>  <span class='chapter-title'>0 — Quick-Start: Vorbereitung zu Hause</span>"
+      "Teil 0 — Vorbereitung",
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>0 — Quick-Start: die Werkzeuge einrichten</span>"
     ]
   },
   {
     "objectID": "parts/00-vorbereitung.html#hakt",
     "href": "parts/00-vorbereitung.html#hakt",
-    "title": "0 — Quick-Start: Vorbereitung zu Hause",
+    "title": "0 — Quick-Start: die Werkzeuge einrichten",
     "section": "Wenn etwas hakt",
     "text": "Wenn etwas hakt\nNotieren Sie, an welchem Schritt es hängt, und machen Sie einen Screenshot der Fehlermeldung. Viele Probleme löst der KI-Tutor, wenn Sie ihm Betriebssystem, Schritt und Fehlermeldung nennen. Typische Fehler und ihre Lösung stehen im Anhang Trouble-Shooting. Was offen bleibt, klären wir im Setup-Check zu Beginn des Workshops gemeinsam.",
     "crumbs": [
-      "Teil 0 — Vorbereitung zu Hause",
-      "<span class='chapter-number'>2</span>  <span class='chapter-title'>0 — Quick-Start: Vorbereitung zu Hause</span>"
+      "Teil 0 — Vorbereitung",
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>0 — Quick-Start: die Werkzeuge einrichten</span>"
     ]
   },
   {
     "objectID": "parts/00-vorbereitung.html#quellen",
     "href": "parts/00-vorbereitung.html#quellen",
-    "title": "0 — Quick-Start: Vorbereitung zu Hause",
+    "title": "0 — Quick-Start: die Werkzeuge einrichten",
     "section": "Quellen",
     "text": "Quellen\nAnthropic. (o. J.). Install Claude Desktop. Claude Help Center. Abgerufen am 28. Oktober 2026, von https://support.claude.com/en/articles/10065433\nOpenAI. (o. J.). Codex quickstart. OpenAI Developers. Abgerufen am 28. Oktober 2026, von https://developers.openai.com/codex/quickstart",
     "crumbs": [
-      "Teil 0 — Vorbereitung zu Hause",
-      "<span class='chapter-number'>2</span>  <span class='chapter-title'>0 — Quick-Start: Vorbereitung zu Hause</span>"
+      "Teil 0 — Vorbereitung",
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>0 — Quick-Start: die Werkzeuge einrichten</span>"
     ]
   },
   {
@@ -155,7 +155,7 @@
     "section": "",
     "text": "1. Begriffe raten: Was ist ein Token, was ein Agent?\nDie ersten sechs Beispiele stammen aus meiner eigenen Lehre und laufen in gewöhnlichen Online-Skripten: als eingebettetes Spiel, als Animation, als Video oder als Link in ein Rechenblatt. Die Beispiele 7 und 8 hat Ethan Mollick vorgestellt; sie zeigen, was jenseits davon schon geht. Die Beispiele 9 und 10 stammen von anderen Autoren und stehen für Formate, die sich gerade ausbreiten: den interaktiven Aufsatz und das virtuelle Experiment. Bis auf den Aufsatz über Rechenzentren, dessen Entstehung nicht offengelegt ist, sind alle Beispiele mit generativer KI entstanden. Zusammen zeigen sie die Spannweite dessen, was Sie im Workshop für Ihr eigenes Fach bauen können. Schauen Sie bei jedem Beispiel weniger auf die Technik als auf die Frage, was die Lernenden tun, während sie es benutzen. Arbeiten anderer Autorinnen und Autoren, nach Fächern geordnet, finden Sie auf der nächsten Seite unter Best-Practice Beispiele für visuelle Erklärungen.\nEin Zuordnungsspiel aus dem Skript „KI als Hilfe zum Lehren und Lernen”: Begriffe aus der Welt der Sprachmodelle werden den passenden Definitionen zugeordnet, auf Wunsch im Level Fortgeschritten mit Agenten-Begriffen und einer Diagnose-Runde zu typischen Problemen. Wer rät und danach die Auflösung sieht, ruft Wissen ab, statt es nur wiederzuerkennen, und behält es dadurch länger (Roediger & Karpicke, 2006).\nSpiel im eigenen Fenster öffnen →",
     "crumbs": [
-      "Teil 0 — Vorbereitung zu Hause",
+      "Teil 0 — Vorbereitung",
       "<span class='chapter-number'>3</span>  <span class='chapter-title'>Galerie</span>"
     ]
   },
@@ -166,7 +166,7 @@
     "section": "2. Interaktive Prozesslinie: Wo ist der Engpass?",
     "text": "2. Interaktive Prozesslinie: Wo ist der Engpass?\nAus dem Modul Sustainable Supply Chain Management. Vier Freunde wollen 24 Pizzen backen, haben aber nur einen Ofen; in der zweiten Variante läuft die Brötchenlinie der Bäckerei Kaya aus dem Fall unten durch die Nacht. Die Lernenden verändern Schritte, Personal, Nachfrage und Auftragsgröße und sehen sofort, wie sich Kapazität, Engpasszeit und Durchlaufzeit verschieben. Drei Aufgaben lenken das Ausprobieren, etwa: Welche Änderung bringt nichts für die Ausbringung pro Stunde? Beweisen Sie es. Wer ein Modell selbst verändert und das Ergebnis vorher begründet, lernt aktiver als beim Lesen einer fertigen Rechnung (Fiorella & Mayer, 2016); die Formeln stehen unter dem Widget, damit niemand im Probieren stecken bleibt.\n\n\nWidget im eigenen Fenster öffnen →\nWie Sie ein solches Widget für Ihr Fach von der KI bauen lassen, zeigt Kapitel 8.",
     "crumbs": [
-      "Teil 0 — Vorbereitung zu Hause",
+      "Teil 0 — Vorbereitung",
       "<span class='chapter-number'>3</span>  <span class='chapter-title'>Galerie</span>"
     ]
   },
@@ -177,7 +177,7 @@
     "section": "3. Fall-Teaser: Backhaus Kaya",
     "text": "3. Fall-Teaser: Backhaus Kaya\nFünf Sekunden, eine Bäckerin allein in ihrer Backstube bei Nacht. Der Teaser eröffnet die Fallstudie zur Bäckerei aus Beispiel 2, die sich über mehrere Wochen durch das SSCM-Modul zieht: Prozessstrategie, CO₂-Bilanz, Qualität, Prognose, jedes Mal am selben Betrieb. Geschichten mit einer Hauptfigur und einem Konflikt bleiben besser im Gedächtnis als die gleiche Information in Listenform (Willingham, 2009); das kurze Video gibt der Figur ein Gesicht, bevor die Zahlen kommen.\n\n  \n    \n    Teaser ansehen (MP4, 5 s)\n  \n  Teaser zur Fallstudie „Backhaus Kaya\" (SSCM, Woche 2). Betrieb und Personen sind fiktiv.",
     "crumbs": [
-      "Teil 0 — Vorbereitung zu Hause",
+      "Teil 0 — Vorbereitung",
       "<span class='chapter-number'>3</span>  <span class='chapter-title'>Galerie</span>"
     ]
   },
@@ -188,7 +188,7 @@
     "section": "4. Colab-Arbeitsblatt: Mias Umzugstag als Modell",
     "text": "4. Colab-Arbeitsblatt: Mias Umzugstag als Modell\nGoogle Colab ist ein Dokument im Browser, in dem Text und kleine Programmstücke abwechseln; Studierende brauchen nur ein Google-Konto, keine Installation. Im Arbeitsblatt aus Woche 1 rechnen die Studierenden einen Umzug erst von Hand und bauen dieselbe Rechnung dann als kleines Modell nach. Danach beantwortet das Modell in Sekunden Fragen, die von Hand je eine Stunde kosten würden: größerer Transporter? ein vierter Helfer? Wer selbst etwas erzeugt, statt fertige Lösungen zu lesen, lernt nachhaltiger (Fiorella & Mayer, 2016).\n\n\n\n\n\n\nTippArbeitsblatt ausprobieren\n\n\n\nIn Google Colab öffnen →\nColab öffnet eine Kopie nur für Sie; Sie können nichts kaputt machen. Zellen führen Sie mit dem Play-Knopf links daneben aus.\n\n\nWie ein solches Arbeitsblatt aufgebaut ist und wie Sie eines für Ihr Fach entwerfen lassen, zeigt ebenfalls Kapitel 8.",
     "crumbs": [
-      "Teil 0 — Vorbereitung zu Hause",
+      "Teil 0 — Vorbereitung",
       "<span class='chapter-number'>3</span>  <span class='chapter-title'>Galerie</span>"
     ]
   },
@@ -199,7 +199,7 @@
     "section": "5. Lern-Song: Every Forecast Is Wrong",
     "text": "5. Lern-Song: Every Forecast Is Wrong\nEin animiertes Song-Video aus dem heutigen SSCM-Termin: Ein Campus-Café zählt seine Kaffeebecher, fünf Prognoseverfahren treten gegeneinander an (naiv, gleitender Durchschnitt, exponentielle Glättung, Wochentagsindex, Wochentagsindex mit Trend), und die Refrains vergleichen ihre Fehler mit MAD und MAPE. In drei Instrumentalpausen erscheint eine Rechnung; wer dort anhält und mitrechnet, bevor die nächste Zeile kommt, macht aus dem Zuhören eine Abrufübung (Roediger & Karpicke, 2006). Untertitel lassen sich über CC im Player einschalten.\n\n  \n    \n    \n    Video ansehen (MP4, 5:15)\n  \n  Liedtext, Beispieldaten und Animationscode: Claude Opus 5.5 · Musik: Suno · Café und Zahlen sind fiktiv · geprüft von Roman Bartnik",
     "crumbs": [
-      "Teil 0 — Vorbereitung zu Hause",
+      "Teil 0 — Vorbereitung",
       "<span class='chapter-number'>3</span>  <span class='chapter-title'>Galerie</span>"
     ]
   },
@@ -210,7 +210,7 @@
     "section": "6. Vokabel-App: Wörter sammeln",
     "text": "6. Vokabel-App: Wörter sammeln\nEin Französisch-Trainer zum Lehrwerk À plus! (Unités 1–5, knapp 400 Wörter mit je zwei Beispielsätzen), gebaut mit Codex. Geübt wird in mehreren Richtungen: Deutsch→Französisch tippen, Französisch→Deutsch, Lautschrift→Schreibweise und ganze Sätze übersetzen. Ein Wort gilt erst als „gesammelt”, wenn es in jeder Richtung beim ersten Versuch sitzt; wer zweimal danebenliegt, findet es auf einer persönlichen Fehlerliste wieder. Das Prinzip ist dasselbe wie beim Begriffe-Raten oben: abrufen statt wiederlesen (Roediger & Karpicke, 2006). Ein Fach braucht dafür keine Programmierkenntnisse, sondern eine saubere Wortliste und eine klare Vorstellung davon, wann etwas als gelernt gilt.\n\n\nApp im eigenen Fenster öffnen →",
     "crumbs": [
-      "Teil 0 — Vorbereitung zu Hause",
+      "Teil 0 — Vorbereitung",
       "<span class='chapter-number'>3</span>  <span class='chapter-title'>Galerie</span>"
     ]
   },
@@ -221,7 +221,7 @@
     "section": "11. Ihr Beispiel vom Workshop-Tag",
     "text": "11. Ihr Beispiel vom Workshop-Tag\n\n\n\n\n\n\nHinweisPlatzhalter\n\n\n\nHier erscheint nach dem Präsenz-Workshop, was die Teilnehmenden gebaut haben: Links auf die veröffentlichten Skripte und eine Auswahl der schönsten Interaktionen.",
     "crumbs": [
-      "Teil 0 — Vorbereitung zu Hause",
+      "Teil 0 — Vorbereitung",
       "<span class='chapter-number'>3</span>  <span class='chapter-title'>Galerie</span>"
     ]
   },
@@ -232,7 +232,7 @@
     "section": "Quellen",
     "text": "Quellen\n\n\nFiorella, L., & Mayer, R. E. (2016). Eight Ways to Promote Generative Learning. Educational Psychology Review, 28(4), 717–741. https://doi.org/10.1007/s10648-015-9348-9\n\n\nMollick, E. (2026). The Overhang. One Useful Thing. https://www.oneusefulthing.org/p/the-overhang\n\n\nRoediger, H. L., & Karpicke, J. D. (2006). Test-Enhanced Learning: Taking Memory Tests Improves Long-Term Retention. Psychological Science, 17(3), 249–255. https://doi.org/10.1111/j.1467-9280.2006.01693.x\n\n\nWillingham, D. T. (2009). Why Don’t Students Like School? A Cognitive Scientist Answers Questions About How the Mind Works and What It Means for the Classroom. Jossey-Bass.",
     "crumbs": [
-      "Teil 0 — Vorbereitung zu Hause",
+      "Teil 0 — Vorbereitung",
       "<span class='chapter-number'>3</span>  <span class='chapter-title'>Galerie</span>"
     ]
   },
@@ -241,9 +241,9 @@
     "href": "parts/best-practice.html",
     "title": "Best-Practice Beispiele für visuelle Erklärungen",
     "section": "",
-    "text": "1. Mathematik und Statistik\nDie Galerie zeigt, was in meinen eigenen Skripten läuft. Diese Seite blickt nach außen: auf Simulationen, Animationen und interaktive Essays anderer Leute, die zeigen, wie eine gute visuelle Erklärung aussieht. Die Beispiele gehen drei Wege, und alle drei stehen Ihnen im Workshop offen. Man kann eine fertige Simulation ins eigene Skript einbetten, einen Gedankengang Schritt für Schritt animieren oder die Visualisierung von der KI bauen lassen.\nSchauen Sie sich vor dem Workshop zwei oder drei Beispiele an, die zu Ihrem Fach passen. Halten Sie bei einem davon fest, was die Lernenden darin tun, und bringen Sie eine Idee mit, die Sie auf Ihr eigenes Thema übertragen möchten.\nPhET-Simulationen (University of Colorado Boulder). Das sind fertige, didaktisch erforschte Simulationen (Wieman et al., 2008), alle auf Deutsch und per iFrame einbettbar. Ein iFrame ist ein Fenster in der eigenen Seite, das eine fremde Website zeigt. Für die nicht-kommerzielle Lehre ist die Nutzung frei, solange PhET genannt wird. Die Links unten sind auf eine Version festgelegt, damit sich eine Simulation nicht unbemerkt ändert.\nSeeing Theory (Daniel Kunin, Brown University) erklärt Wahrscheinlichkeit und Statistik in sechs Kapiteln, vom Münzwurf bis zur Regression. Die Seite ist archiviert, ihre Gestaltung ist aber bis heute ein Vorbild: Jede Formel hat ein Bild, an dem man drehen kann.\nExplained Visually (Victor Powell und Lewis Lehe) bietet kurze Erklärseiten zu Matrizen, Eigenvektoren, Markow-Ketten und anderem. Jede Seite trägt einen einzigen Gedanken und hat eine Grafik zum Ziehen und Verschieben.\nImmersive Linear Algebra (Ström, Åström und Akenine-Möller) ist ein ganzes Lehrbuch zur linearen Algebra mit interaktiven Abbildungen. Daran sieht man gut, wie sich Text und Interaktion in einem Skript abwechseln können.\nWhy Momentum Really Works ist ein Artikel aus der Fachzeitschrift Distill über ein Optimierungsverfahren (Goh, 2017). Schieberegler für Schrittweite und Momentum verändern die Konvergenz sofort sichtbar. Das Beispiel zeigt, dass interaktive Erklärungen auch in der Forschungskommunikation funktionieren.\nGeoGebra und Desmos sind die Klassiker für Funktionen und Geometrie. Zu beiden gibt es große Sammlungen fertiger Materialien, und viele davon lassen sich ebenfalls einbetten.",
+    "text": "1. Mathematik und Statistik\nDie Galerie zeigt, was in meinen eigenen Skripten läuft. Diese Seite blickt nach außen: auf Simulationen, Animationen und interaktive Essays anderer Leute, die zeigen, wie eine gute visuelle Erklärung aussieht. Die Beispiele gehen drei Wege, und alle drei stehen Ihnen im Workshop offen. Man kann eine fertige Simulation ins eigene Skript einbetten, einen Gedankengang Schritt für Schritt animieren oder die Visualisierung von der KI bauen lassen.\nSchauen Sie sich zwei oder drei Beispiele an, die zu Ihrem Fach passen. Halten Sie bei einem davon fest, was die Lernenden darin tun, und notieren Sie eine Idee, die Sie auf Ihr eigenes Thema übertragen möchten.\nPhET-Simulationen (University of Colorado Boulder). Das sind fertige, didaktisch erforschte Simulationen (Wieman et al., 2008), alle auf Deutsch und per iFrame einbettbar. Ein iFrame ist ein Fenster in der eigenen Seite, das eine fremde Website zeigt. Für die nicht-kommerzielle Lehre ist die Nutzung frei, solange PhET genannt wird. Die Links unten sind auf eine Version festgelegt, damit sich eine Simulation nicht unbemerkt ändert.\nSeeing Theory (Daniel Kunin, Brown University) erklärt Wahrscheinlichkeit und Statistik in sechs Kapiteln, vom Münzwurf bis zur Regression. Die Seite ist archiviert, ihre Gestaltung ist aber bis heute ein Vorbild: Jede Formel hat ein Bild, an dem man drehen kann.\nExplained Visually (Victor Powell und Lewis Lehe) bietet kurze Erklärseiten zu Matrizen, Eigenvektoren, Markow-Ketten und anderem. Jede Seite trägt einen einzigen Gedanken und hat eine Grafik zum Ziehen und Verschieben.\nImmersive Linear Algebra (Ström, Åström und Akenine-Möller) ist ein ganzes Lehrbuch zur linearen Algebra mit interaktiven Abbildungen. Daran sieht man gut, wie sich Text und Interaktion in einem Skript abwechseln können.\nWhy Momentum Really Works ist ein Artikel aus der Fachzeitschrift Distill über ein Optimierungsverfahren (Goh, 2017). Schieberegler für Schrittweite und Momentum verändern die Konvergenz sofort sichtbar. Das Beispiel zeigt, dass interaktive Erklärungen auch in der Forschungskommunikation funktionieren.\nGeoGebra und Desmos sind die Klassiker für Funktionen und Geometrie. Zu beiden gibt es große Sammlungen fertiger Materialien, und viele davon lassen sich ebenfalls einbetten.",
     "crumbs": [
-      "Teil 0 — Vorbereitung zu Hause",
+      "Teil 0 — Vorbereitung",
       "<span class='chapter-number'>4</span>  <span class='chapter-title'>Best-Practice Beispiele für visuelle Erklärungen</span>"
     ]
   },
@@ -254,7 +254,7 @@
     "section": "",
     "text": "Ableitung und Integral: Eine Kurve zeichnen und zusehen, wie Ableitung und Integral mitwandern. Ideal für die Aufgabe „Skizzieren Sie erst die Ableitung, dann blenden Sie sie ein“.\nKurvenanpassung: Messpunkte setzen und Polynome verschiedenen Grades anpassen, samt Bestimmtheitsmaß. Daran zeigt sich, wann ein Modell zu gut passt.\nLineare Regression: Erst die Gerade von Hand legen, dann gegen die Methode der kleinsten Quadrate antreten.\nFourier: Wellen erzeugen: Ein Rechtecksignal aus Sinustermen aufbauen. Der Überschwinger an den Kanten (Gibbs-Phänomen) bleibt, egal wie viele Terme man hinzufügt.\nVektoraddition, Trigonometrie-Tour und Plinko-Nagelbrett (Binomialverteilung): Grundlagen zum Anfassen.",
     "crumbs": [
-      "Teil 0 — Vorbereitung zu Hause",
+      "Teil 0 — Vorbereitung",
       "<span class='chapter-number'>4</span>  <span class='chapter-title'>Best-Practice Beispiele für visuelle Erklärungen</span>"
     ]
   },
@@ -265,7 +265,7 @@
     "section": "2. Technik und Naturwissenschaften",
     "text": "2. Technik und Naturwissenschaften\nPhET für Mechanik und Elektrotechnik. Drei Beispiele sind Normalmoden (gekoppelte Schwingungen als anschauliches Eigenwertproblem), Massen und Federn und Stromkreise: Wechselstrom. Alle weiteren Simulationen finden Sie im deutschen PhET-Katalog.\nBartosz Ciechanowski schreibt interaktive Essays über mechanische Uhren, Zahnräder, GPS, Kameras und den Mond. Sie sind der Qualitätsmaßstab des Genres: Jede Abbildung lässt sich drehen oder bewegen, und der Text führt Schritt für Schritt von der Alltagsbeobachtung zum Prinzip. Zum Nachbauen sind sie nicht gedacht, wohl aber zum Staunen und Abschauen.\nHow the Internet Works begleitet ein Datenpaket auf seinem Weg durchs Netz, von der Adresse bis zur Antwort des Servers. Die Seite passt zu jeder Einführung in Informatik und erklärt nebenbei, was beim Veröffentlichen eines Skripts auf GitHub Pages technisch passiert.\nThe Last Lab Assistant ist ein Lernspiel zur Quanteninformatik für Hochschulkurse, auf Deutsch und Englisch spielbar. Ein Lichtblitz im Keller, ein leeres Labor, ein Roboter namens M0 und ein Funkgerät, das noch funktioniert: Aus dieser Ausgangslage führt das Spiel in Episoden vom einzelnen Qubit bis zu Dichtematrizen und Quantenschaltkreisen. Das Beispiel zeigt, wie eine Rahmengeschichte selbst sehr abstrakten Stoff trägt, weil Figur und Konflikt die Aufmerksamkeit binden (Willingham, 2009). Der Spielstand lässt sich speichern, sodass man über mehrere Sitzungen spielen kann. Autorschaft und Lizenz nennt die Seite nicht. Fragen Sie deshalb vor dem Einbetten nach und verlinken Sie das Spiel bis dahin nur.",
     "crumbs": [
-      "Teil 0 — Vorbereitung zu Hause",
+      "Teil 0 — Vorbereitung",
       "<span class='chapter-number'>4</span>  <span class='chapter-title'>Best-Practice Beispiele für visuelle Erklärungen</span>"
     ]
   },
@@ -276,7 +276,7 @@
     "section": "4. Sprachmodelle von innen sehen",
     "text": "4. Sprachmodelle von innen sehen\nTransformer Explainer lässt ein kleines Sprachmodell (GPT-2) direkt im Browser laufen (Cho et al., 2025). Man gibt einen Satz ein und verfolgt, wie daraus Wahrscheinlichkeiten für das nächste Wort werden. Ein Regler für die „Temperatur“ zeigt, warum dieselbe Frage verschiedene Antworten bekommt. Für Mathematik ist das ein unerwartet guter Anwendungsfall von Matrizenrechnung und Wahrscheinlichkeit.\nLLM Visualization (Brendan Bycroft) zeigt dasselbe Prinzip als begehbares 3D-Modell, Rechenschritt für Rechenschritt. Es ist anspruchsvoller als der Transformer Explainer und eignet sich gut als Vertiefung.",
     "crumbs": [
-      "Teil 0 — Vorbereitung zu Hause",
+      "Teil 0 — Vorbereitung",
       "<span class='chapter-number'>4</span>  <span class='chapter-title'>Best-Practice Beispiele für visuelle Erklärungen</span>"
     ]
   },
@@ -287,7 +287,7 @@
     "section": "5. Wirtschaft, Entscheidungen, Systeme",
     "text": "5. Wirtschaft, Entscheidungen, Systeme\nThe Evolution of Trust (Nicky Case) ist ein Spiel zum wiederholten Gefangenendilemma. Wer mitspielt, entdeckt selbst, warum Vertrauen entsteht oder zerfällt. Erst danach kommt die Theorie. Das Spiel zeigt, wie Spieltheorie fast ohne Formeln auskommt.\nCan you manage a supply chain? (Open University) ist eine zehnminütige Variante des Beer Game, gespielt mit Dosen voller Bohnen. Man bestellt für eine Stufe der Lieferkette und erlebt den Bullwhip-Effekt am eigenen Lager. Webbasierte Simulationen dieser Art haben sich in der Lehre zu Warteschlangen und Lagerhaltung bewährt (Dobson & Shumsky, 2006).\nExplorable Explanations ist eine Sammelseite, die eine lose Gemeinschaft aus Gestalterinnen, Programmierern und Lehrenden pflegt. Dort finden sich Explorables aus vielen Fächern, nach Themen geordnet, und Hinweise zum Selbermachen. Sie ist ein guter Startpunkt, wenn Ihr Fach oben nicht vorkommt.",
     "crumbs": [
-      "Teil 0 — Vorbereitung zu Hause",
+      "Teil 0 — Vorbereitung",
       "<span class='chapter-number'>4</span>  <span class='chapter-title'>Best-Practice Beispiele für visuelle Erklärungen</span>"
     ]
   },
@@ -298,7 +298,7 @@
     "section": "7. Scrollytelling: Text führt durch ein Bild",
     "text": "7. Scrollytelling: Text führt durch ein Bild\nBeim Scrollytelling bleibt eine Grafik stehen, während der Text daneben vorbeiläuft. Wie ein Museumsführer zeigt der Text nacheinander auf einzelne Stellen, und die Grafik zoomt, markiert oder wechselt. Mit der Quarto-Erweiterung Closeread geht das ohne Webentwicklung, also mit demselben Werkzeug, das Sie im Workshop nutzen.\n\nCloseread-Galerie: alle prämierten Beispiele auf einen Blick.\nMinards Karte von Napoleons Russlandfeldzug: die berühmte Grafik, Schicht für Schicht erklärt.\nGemeindebau in Wien (Matthias Schnetzer): Stadtgeschichte und Sozialpolitik mit Karten und Daten.\nPictures of Pensions: Rentenrechnung, Schritt für Schritt aufgebaut.\nLearn Closeread (Gaston Sanchez): eine Anleitung zum Selbstlernen, falls Sie es ausprobieren möchten.",
     "crumbs": [
-      "Teil 0 — Vorbereitung zu Hause",
+      "Teil 0 — Vorbereitung",
       "<span class='chapter-number'>4</span>  <span class='chapter-title'>Best-Practice Beispiele für visuelle Erklärungen</span>"
     ]
   },
@@ -309,7 +309,7 @@
     "section": "8. Animation: Schritt für Schritt herleiten",
     "text": "8. Animation: Schritt für Schritt herleiten\n3Blue1Brown (Grant Sanderson) ist eine Reihe von Mathematik-Videos zu linearer Algebra, Analysis und neuronalen Netzen. Formeln und Kurven entstehen darin vor den Augen der Zuschauer. Die Videos zeigen, wie viel eine gut getaktete Animation erklären kann: Jeder neue Schritt erscheint genau dann, wenn der Sprecher ihn braucht.\nManim ist das Werkzeug hinter diesen Videos, eine Python-Bibliothek, die mathematische Animationen Bild für Bild zeichnet. Mit Manim Slides wird daraus eine Präsentation im Browser, die man Klick für Klick weiterschaltet. So kann man in der Vorlesung bei jeder Umformung anhalten. Python müssen Sie dafür nicht lernen. Die KI schreibt den Code, Sie prüfen die Mathematik.\nRemotion erzeugt Erklärvideos als Programmcode und arbeitet gut mit KI-Agenten zusammen. Vor dem Einsatz an einer Hochschule sollten Sie die Lizenz prüfen, denn die kostenlose Nutzung gilt nur für Einzelpersonen, kleine Firmen und gemeinnützige Organisationen.",
     "crumbs": [
-      "Teil 0 — Vorbereitung zu Hause",
+      "Teil 0 — Vorbereitung",
       "<span class='chapter-number'>4</span>  <span class='chapter-title'>Best-Practice Beispiele für visuelle Erklärungen</span>"
     ]
   },
@@ -320,7 +320,7 @@
     "section": "9. Die KI baut die Visualisierung selbst",
     "text": "9. Die KI baut die Visualisierung selbst\nSeit 2026 erzeugen die großen Chatbots auf Zuruf eigene interaktive Grafiken. Für Ihr Skript sind sie ein schneller Entwurf. Was dabei entsteht, lässt sich oft als HTML-Datei übernehmen und dann im Skript verfeinern.\n\nClaude: Visualisierungen im Chat (März 2026): Diagramme und Grafiken direkt in der Antwort, zum Beispiel eine Zinseszins-Kurve zum Verschieben. Die Funktion ist auf allen Tarifen aktiv.\nChatGPT: dynamische visuelle Erklärungen (März 2026): über 70 Konzepte aus Mathematik und Naturwissenschaften als interaktives Modul, vom Satz des Pythagoras bis zum ohmschen Gesetz. Eine gute Probe aufs Exempel: Wie weit kommt man damit in zehn Sekunden, und was fehlt dann noch?\nGemini: interaktive Simulationen und 3D-Modelle (April 2026): etwa ein Doppelpendel oder die Mondbahn mit Reglern für Geschwindigkeit und Schwerkraft. Zum Start war die Funktion für Education- und Workspace-Konten nicht freigeschaltet. Prüfen Sie das bei einem Hochschulkonto.\nGoogle Learn Your Way: ein Forschungsprojekt, das Lehrbuchtexte mit KI in Quiz, Mindmap und Audio-Lektion umbaut. In einer kleinen randomisierten Studie mit 60 Jugendlichen lag das Behalten nach drei bis fünf Tagen bei 78 % gegenüber 67 % mit einem gewöhnlichen PDF-Leser.\nSimon Willison: Useful patterns for building HTML tools: wie man sich von der KI kleine Werkzeuge bauen lässt, jedes eine einzelne HTML-Datei. Seine Sammlung zeigt viele Beispiele dafür. Der Text taugt als Vorlage für eigene Prompts.",
     "crumbs": [
-      "Teil 0 — Vorbereitung zu Hause",
+      "Teil 0 — Vorbereitung",
       "<span class='chapter-number'>4</span>  <span class='chapter-title'>Best-Practice Beispiele für visuelle Erklärungen</span>"
     ]
   },
@@ -331,7 +331,7 @@
     "section": "10. Werkzeuge zum Selberbauen",
     "text": "10. Werkzeuge zum Selberbauen\nquarto-live lässt R oder Python im Browser der Lernenden laufen, wie einen Taschenrechner, der ins Skript eingebaut ist. Dazu gehören Übungen mit Tipps, Musterlösung und automatischer Prüfung. Das Ganze braucht keinen Server und läuft auch auf GitHub Pages. Das Paket learnr2 erleichtert den Einstieg aus RStudio heraus.\nWebWriter (RWTH Aachen) ist ein Autorenwerkzeug für interaktive Arbeitsblätter, das ohne Programmierung auskommt (Salmen et al., 2023). Es ist eine Alternative für alle, denen Quarto zu technisch ist.",
     "crumbs": [
-      "Teil 0 — Vorbereitung zu Hause",
+      "Teil 0 — Vorbereitung",
       "<span class='chapter-number'>4</span>  <span class='chapter-title'>Best-Practice Beispiele für visuelle Erklärungen</span>"
     ]
   },
@@ -342,7 +342,7 @@
     "section": "Quellen",
     "text": "Quellen\n\n\nCho, A., Kim, G. C., Karpekov, A., Helbling, A., Wang, Z. J., Lee, S., Hoover, B., & Chau, D. H. (2025). Transformer Explainer: Interactive Learning of Text-Generative Models. Proceedings of the AAAI Conference on Artificial Intelligence, 39, 29625–29627. https://doi.org/10.1609/aaai.v39i28.35347\n\n\nDobson, G., & Shumsky, R. A. (2006). Web-Based Simulations for Teaching Queueing, Little’s Law, and Inventory Management. INFORMS Transactions on Education, 7(1), 106–124. https://doi.org/10.1287/ited.7.1.106\n\n\nFiorella, L., & Mayer, R. E. (2016). Eight Ways to Promote Generative Learning. Educational Psychology Review, 28(4), 717–741. https://doi.org/10.1007/s10648-015-9348-9\n\n\nGoh, G. (2017). Why Momentum Really Works. Distill, 2(4), e6. https://doi.org/10.23915/distill.00006\n\n\nRutten, N., Joolingen, W. R. van, & Veen, J. T. van der. (2012). The learning effects of computer simulations in science education. Computers & Education, 58(1), 136–153. https://doi.org/10.1016/j.compedu.2011.07.017\n\n\nSalmen, F., Roepke, R., & Schroeder, U. (2023). WebWriter: A System to Author and Remix Explorables – Requirements & First Prototype. Proceedings of DELFI Workshops 2023, 39–48. https://doi.org/10.18420/wsdelfi2023-13\n\n\nWieman, C. E., Adams, W. K., & Perkins, K. K. (2008). PhET: Simulations That Enhance Learning. Science, 322(5902), 682–683. https://doi.org/10.1126/science.1161948\n\n\nWillingham, D. T. (2009). Why Don’t Students Like School? A Cognitive Scientist Answers Questions About How the Mind Works and What It Means for the Classroom. Jossey-Bass.",
     "crumbs": [
-      "Teil 0 — Vorbereitung zu Hause",
+      "Teil 0 — Vorbereitung",
       "<span class='chapter-number'>4</span>  <span class='chapter-title'>Best-Practice Beispiele für visuelle Erklärungen</span>"
     ]
   },
@@ -703,7 +703,7 @@
     "href": "parts/02-setup.html#setup-check",
     "title": "2 — RStudio + erstes Skript (lokal)",
     "section": "Setup-Check: 15 Minuten zum Start",
-    "text": "Setup-Check: 15 Minuten zum Start\nInstalliert haben Sie zu Hause, in Teil 0. Bevor es losgeht, prüfen wir gemeinsam, ob alle Werkzeuge auf jedem Laptop laufen. Das ist der Rundgang vor dem Abflug: Niemand baut das Flugzeug neu, aber alle schauen, ob Tank, Klappen und Funk funktionieren.\n\n\n\nPrüfen\nSo geht es\nWenn es nicht klappt\n\n\n\n\nQuarto\nRStudio öffnen, im Reiter Terminal quarto --version eingeben\nQuarto aus Teil 0, Schritt 2 nachinstallieren, RStudio neu starten\n\n\nRendern\nGeneralprobe-Ordner öffnen, quarto preview\nFehlermeldung als Screenshot an den Tutor oder an mich\n\n\nZotero-Export\nreferences.bib aus dem Selbsttest in RStudio öffnen\nerst in Phase 2 nötig, bis dahin nachholen\n\n\nGitHub Desktop\nBenutzername oben links sichtbar\nerst in Phase 3 nötig, bis dahin nachholen\n\n\nKI-Assistenz\nClaude Desktop (Cowork) oder Codex startet, Tutor-Link öffnet sich\nTutor im Browser reicht für Phase 1\n\n\n\nWer alle fünf Zeilen grün hat, hilft der Nachbarin. Was in 15 Minuten nicht läuft, wird parallel gelöst, während die anderen mit Kapitel 1 weitermachen; niemand verpasst dadurch eine Phase, weil Zotero und GitHub erst später gebraucht werden.",
+    "text": "Setup-Check: 15 Minuten zum Start\nDie Installation beschreibt Teil 0. Bevor es losgeht, prüfen wir gemeinsam, ob alle Werkzeuge auf jedem Laptop laufen. Das ist der Rundgang vor dem Abflug: Niemand baut das Flugzeug neu, aber alle schauen, ob Tank, Klappen und Funk funktionieren.\n\n\n\nPrüfen\nSo geht es\nWenn es nicht klappt\n\n\n\n\nQuarto\nRStudio öffnen, im Reiter Terminal quarto --version eingeben\nQuarto aus Teil 0, Schritt 2 nachinstallieren, RStudio neu starten\n\n\nRendern\nGeneralprobe-Ordner öffnen, quarto preview\nFehlermeldung als Screenshot an den Tutor oder an mich\n\n\nZotero-Export\nreferences.bib aus dem Selbsttest in RStudio öffnen\nerst in Phase 2 nötig, bis dahin nachholen\n\n\nGitHub Desktop\nBenutzername oben links sichtbar\nerst in Phase 3 nötig, bis dahin nachholen\n\n\nKI-Assistenz\nClaude Desktop (Cowork) oder Codex startet, Tutor-Link öffnet sich\nTutor im Browser reicht für Phase 1\n\n\n\nWer alle fünf Zeilen grün hat, hilft der Nachbarin. Was in 15 Minuten nicht läuft, wird parallel gelöst, während die anderen mit Kapitel 1 weitermachen; niemand verpasst dadurch eine Phase, weil Zotero und GitHub erst später gebraucht werden.",
     "crumbs": [
       "Werkzeugkasten — zum Nachschlagen",
       "<span class='chapter-number'>11</span>  <span class='chapter-title'>2 — RStudio + erstes Skript (lokal)</span>"
@@ -2091,7 +2091,7 @@
     "section": "3. Virtuelle Experimente",
     "text": "3. Virtuelle Experimente\nEin virtuelles Experiment ist ein Versuchsaufbau im Browser: Die Lernenden stellen Bauteile oder Werte ein, sagen das Ergebnis vorher und sehen dann, ob die Messung ihnen recht gibt. Früher brauchte man dafür ein Entwicklerteam wie bei PhET. Inzwischen bauen Lehrende solche Versuche mit KI selbst, meist als einzelne HTML-Datei, die sich per iFrame ins Skript setzen lässt. Simulationen ergänzen den Unterricht wirksam, besonders als Vorbereitung auf das echte Labor; eine aufwendigere Darstellung bringt aber nicht automatisch mehr Lernerfolg (Rutten et al., 2012). Ein schlichter 2D-Versuch mit klarer Vorhersage-Aufgabe schlägt deshalb oft die prächtige 3D-Szene.\nElectronics 101 (Dilum Sanjaya) ist ein Einführungskurs in die Elektronik mit 68 Lektionen in zehn Modulen, vom ohmschen Gesetz über Spannungsteiler und Kondensatoren bis zu Transistoren, Operationsverstärkern und Logikgattern. Jede Lektion ist ein Versuch auf einer 3D-Werkbank. Derselbe Aufbau erscheint als Schaltplan und als Steckbrett, und vier Reiter trennen Überblick, Bauteile, Schaltung und Mathematik. Der Autor, ein Software-Entwickler, hat den Kurs nach eigener Aussage mit Claude Opus 5.5 gebaut. Die vier Reiter taugen als Bauplan für eigene Versuche; den Umfang des ganzen Kurses erreicht man mit einem gewöhnlichen KI-Abo nicht. Lizenz und Quellcode nennt die Seite nicht. Einbetten per iFrame geht trotzdem, denn die Seite wird dabei weiter von ihrer eigenen Adresse geladen, wie in der Galerie; kopieren oder nachbauen sollte man sie nicht.\nBeispiele aus anderen Fächern, alle mit KI gebaut:\n\nVirtuelle Labore von Open Source Physics @ Singapore (Loo Kang Wee), etwa zur Wasseraufnahme von Pflanzen, gekennzeichnet als „AI generated“. Dazu gehört ein Workshop mit Prompt-Vorlagen für Lehrkräfte. Er arbeitet mit Vibe Coding: Man beschreibt der KI im Gespräch, was entstehen soll, und schreibt den Code nicht selbst.\nWellen, Vogelschwärme, Schall (Punya Mishra, Arizona State University): Physik-Simulationen mit Claude, samt Bericht, wie sie entstanden sind.\nKlassenspiele zu Kreditrationierung und Bank-Run (Frank Strobel, University of Birmingham): Volkswirtschaft zum Mitspielen, mit Claude gebaut. Seine Lehre daraus: Die didaktische Spezifikation bleibt Sache der Lehrenden, die KI setzt sie nur um.\nThe Cell: Molekularbiologie von der DNA über die mRNA zum Protein, mit fünf echten Sequenzen.",
     "crumbs": [
-      "Teil 0 — Vorbereitung zu Hause",
+      "Teil 0 — Vorbereitung",
       "<span class='chapter-number'>4</span>  <span class='chapter-title'>Best-Practice Beispiele für visuelle Erklärungen</span>"
     ]
   },
@@ -2102,7 +2102,7 @@
     "section": "6. Interaktive Aufsätze: eine Recherche zum Erkunden",
     "text": "6. Interaktive Aufsätze: eine Recherche zum Erkunden\nEin interaktiver Aufsatz ist ein langer Sachtext, in dem die Abbildungen mitdenken: Grafiken wachsen beim Lesen, Regler lassen eine Annahme verändern, Quellen stehen gleich daneben. Das Format eignet sich für Themen, bei denen viele Zahlen erst im Zusammenhang Sinn ergeben. Den Maßstab setzt Bartosz Ciechanowski (siehe Abschnitt 2).\nThe state of data centers (Wondering, 2026) baut beim Scrollen ein KI-Rechenzentrum in 3D auf, Bauteil für Bauteil. Die Kapitel folgen der Anlage: Standortwahl und Stromanschluss, Kühlung und Wasserverbrauch, Racks, Speicher und Glasfaser, dann die Frage, wer die Kosten trägt und was die Nachbarn und die Umwelt davon haben. Zum Schluss geht es um ungewöhnliche Standorte bis hin zu Rechenzentren unter Wasser und im Orbit. An zwei Stellen greifen die Lesenden ein: Ein Knopf schickt eine Frage durchs System, Schalter verändern die Anlage. 112 nummerierte Quellen, darunter Berichte der Internationalen Energieagentur, belegen die Zahlen. Für Fächer wie Supply Chain Management, Energietechnik oder Umweltökonomie ist das ein Vorbild, wie man eine eigene Recherche als Rundgang aufbereitet. Ob KI beim Bau geholfen hat, sagt die Seite nicht; eine Lizenz nennt sie ebenfalls nicht. Das Werkzeug für einen solchen Aufsatz im eigenen Skript stellt der nächste Abschnitt vor.",
     "crumbs": [
-      "Teil 0 — Vorbereitung zu Hause",
+      "Teil 0 — Vorbereitung",
       "<span class='chapter-number'>4</span>  <span class='chapter-title'>Best-Practice Beispiele für visuelle Erklärungen</span>"
     ]
   },
@@ -2113,7 +2113,7 @@
     "section": "7. Umberto Ecos Bibliothek in 3D",
     "text": "7. Umberto Ecos Bibliothek in 3D\nOhne Grundriss rekonstruierte Claude Fable 5.1 Ecos Mailänder Bibliothek aus rund einem Dutzend Filmen, den Regalfotos der Stiftung und zwei Bibliothekskatalogen. Das Modell las Buchrücken Bild für Bild, identifizierte etwa 5.000 Bücher und verteilte sie auf die Regalplätze. Man geht durch die Räume, klickt Bücher an, färbt die Regale nach Sprache, Jahrhundert oder Fachgebiet und folgt Führungen in Ecos eigenen Worten. Didaktisch bemerkenswert: Jedes Buch trägt eine Angabe, wie sicher seine Zuordnung ist. Die Rekonstruktion legt ihre eigene Unsicherheit offen. Ethan Mollick (Wharton School) nutzt das Projekt, um eine Lücke zu beschreiben: Die aktuellen Modelle können weit mehr, als die meisten Menschen ihnen abverlangen, und so etwas hätte früher Wochen menschlicher Arbeit gekostet (Mollick, 2026). Den größten Nutzen ziehen nach seiner Beobachtung diejenigen, die Fachwissen, Urteilsvermögen und Eigeninitiative mitbringen; genau das bringen Lehrende mit. Im Fenster unten bewegen Sie sich mit Maus und Tastatur, auf einem Rechner geht das am besten.\n\n\nBibliothek im eigenen Fenster öffnen →",
     "crumbs": [
-      "Teil 0 — Vorbereitung zu Hause",
+      "Teil 0 — Vorbereitung",
       "<span class='chapter-number'>3</span>  <span class='chapter-title'>Galerie</span>"
     ]
   },
@@ -2124,7 +2124,7 @@
     "section": "8. Zork als 3D-Spiel",
     "text": "8. Zork als 3D-Spiel\nZork I ist ein reines Text-Abenteuer von 1977: Man tippt „go north” und liest, was passiert. Ethan Mollick ließ GPT-6 Astra daraus ein begehbares 3D-Spiel im Browser machen (Mollick, 2026). Weil das Original keine einzige Grafik hat, musste das Modell die ganze Bildwelt selbst entwerfen und Textszenen wie den Kampf mit dem Troll in Action-Sequenzen übersetzen. Das Beispiel zeigt, wie viel Übersetzungsarbeit zwischen Medien ein Modell inzwischen selbständig leistet, einschließlich vieler Gestaltungsentscheidungen, die früher ein Mensch hätte treffen müssen. Die Seite verbietet das Einbetten in andere Websites; das Spiel öffnet sich deshalb in einem eigenen Fenster.\nSpiel starten →",
     "crumbs": [
-      "Teil 0 — Vorbereitung zu Hause",
+      "Teil 0 — Vorbereitung",
       "<span class='chapter-number'>3</span>  <span class='chapter-title'>Galerie</span>"
     ]
   },
@@ -2135,7 +2135,7 @@
     "section": "9. Interaktiver Aufsatz: Was steckt in einem Rechenzentrum?",
     "text": "9. Interaktiver Aufsatz: Was steckt in einem Rechenzentrum?\nThe state of data centers (Wondering, 2026) baut beim Scrollen ein KI-Rechenzentrum in 3D auf, Bauteil für Bauteil: Standort und Netzanschluss, Stromversorgung, Kühlung und Wasser, Racks und Glasfaser, dann die Kosten für Anwohner und Umwelt. Der Text führt, die Szene wächst mit. An zwei Stellen greifen die Lesenden selbst ein: Ein Knopf schickt eine Frage durchs System, Schalter verändern die Anlage. 112 nummerierte Quellen belegen die Zahlen. Ob KI beim Bau geholfen hat, sagt die Seite nicht. Mit der Quarto-Erweiterung Closeread lässt sich das Format ohne Webentwicklung nachbauen; weitere Beispiele stehen unter Interaktive Aufsätze. Scrollen Sie im Fenster unten, um die Szene wachsen zu lassen.\n\n\nAufsatz im eigenen Fenster öffnen →",
     "crumbs": [
-      "Teil 0 — Vorbereitung zu Hause",
+      "Teil 0 — Vorbereitung",
       "<span class='chapter-number'>3</span>  <span class='chapter-title'>Galerie</span>"
     ]
   },
@@ -2146,7 +2146,7 @@
     "section": "10. Virtuelles Experiment: Elektrotechnik auf der Werkbank",
     "text": "10. Virtuelles Experiment: Elektrotechnik auf der Werkbank\nElectronics 101 (Dilum Sanjaya, 2026) ist ein Einführungskurs in die Elektronik mit 68 Lektionen in zehn Modulen, vom ohmschen Gesetz über Spannungsteiler und Kondensatoren bis zu Transistoren und Logikgattern. Jede Lektion ist ein kleiner Versuch auf einer 3D-Werkbank, die man drehen und zoomen kann. Derselbe Aufbau erscheint als Schaltplan und als Steckbrett, und vier Reiter trennen Überblick, Bauteile, Schaltung und Mathematik. Der Autor, ein Software-Entwickler, hat den Kurs nach eigener Aussage mit Claude Opus 5.5 gebaut. Ein einzelnes Experiment dieser Art liegt im Workshop in Reichweite, ein ganzer Kurs nicht. Weitere Beispiele aus anderen Fächern stehen unter Virtuelle Experimente.\n\n\nWerkbank im eigenen Fenster öffnen →",
     "crumbs": [
-      "Teil 0 — Vorbereitung zu Hause",
+      "Teil 0 — Vorbereitung",
       "<span class='chapter-number'>3</span>  <span class='chapter-title'>Galerie</span>"
     ]
   },
@@ -2165,7 +2165,7 @@
     "href": "index.html#ablauf-der-gesamtfassung",
     "title": "Interaktive Skripte mit KI erstellen",
     "section": "Ablauf der Gesamtfassung",
-    "text": "Ablauf der Gesamtfassung\nDer Workshop beginnt mit einem Lernspiel, das schon im ersten Block in Ihrer eigenen Lehreinheit läuft, und arbeitet sich von dort zur ganzen Einheit vor. Die KI übernimmt von Anfang an das Programmieren; Code von Hand schreiben Sie nicht. Alles läuft zunächst auf Ihrem eigenen Rechner.\n\n\n\nTeil\nInhalt\nKapitel\n\n\n\n\nTeil 0 — Vorbereitung zu Hause\nvor dem Workshop: Werkzeuge installieren, Starter-Vorlage einmal rendern (Selbsttest), Rohmaterial sammeln\n0, Galerie, Best Practice\n\n\nBlock 1 — Das erste Spiel\nVorlage öffnen, Grundbegriffe per Multiple Choice sammeln, Memory bauen lassen und einbauen\nBlock 1\n\n\nBlock 2 — Was wirkt?\nFünf Prinzipien und eine Palette von Interaktionstypen; KI schlägt passende Interaktionen vor\nBlock 2\n\n\nBlock 3 — Die Einheit rahmen\nSzene, Vorab-Check, Lernziele, Kernaussagen und Lernfragen per KI\nBlock 3\n\n\nBlock 4 — Feinschliff\neigene Texte, Bilder tauschen, Zotero-Quellen, KI als kritische Erstleserin\nBlock 4\n\n\nBlock 5 — Zusammenfassung und nächste Schritte\nRückblick, Wege der Veröffentlichung, Wegweiser in den Werkzeugkasten\nBlock 5\n\n\nWerkzeugkasten\nzum Nachschlagen: Setup, Bilder, Zotero, Hochschulstil, Diagramme, iFrames und Tutor, Widgets, GitHub Pages, Moodle ohne GitHub, Slides\n1–10\n\n\nKür — nach dem Workshop\neinen Kurs mit einem KI-Agenten bauen; öffentliches und internes Material trennen; das Skript in ILIAS oder Moodle einbinden\n11–13\n\n\n\nJeder Prompt steht in zwei Fassungen: für einen Chat (ChatGPT, Claude, Gemini, Academiccloud), aus dem Sie die Antwort kopieren, und für einen Agenten (Claude Desktop, Codex), der die Dateien selbst in Ihren Ordner schreibt. Alle Prompts gibt es auch als Textdatei.",
+    "text": "Ablauf der Gesamtfassung\nDer Workshop beginnt mit einem Lernspiel, das schon im ersten Block in Ihrer eigenen Lehreinheit läuft, und arbeitet sich von dort zur ganzen Einheit vor. Die KI übernimmt von Anfang an das Programmieren; Code von Hand schreiben Sie nicht. Alles läuft zunächst auf Ihrem eigenen Rechner.\n\n\n\nTeil\nInhalt\nKapitel\n\n\n\n\nTeil 0 — Vorbereitung\nWerkzeuge installieren, Starter-Vorlage einmal rendern (Selbsttest), Rohmaterial sammeln\n0, Galerie, Best Practice\n\n\nBlock 1 — Das erste Spiel\nVorlage öffnen, Grundbegriffe per Multiple Choice sammeln, Memory bauen lassen und einbauen\nBlock 1\n\n\nBlock 2 — Was wirkt?\nFünf Prinzipien und eine Palette von Interaktionstypen; KI schlägt passende Interaktionen vor\nBlock 2\n\n\nBlock 3 — Die Einheit rahmen\nSzene, Vorab-Check, Lernziele, Kernaussagen und Lernfragen per KI\nBlock 3\n\n\nBlock 4 — Feinschliff\neigene Texte, Bilder tauschen, Zotero-Quellen, KI als kritische Erstleserin\nBlock 4\n\n\nBlock 5 — Zusammenfassung und nächste Schritte\nRückblick, Wege der Veröffentlichung, Wegweiser in den Werkzeugkasten\nBlock 5\n\n\nWerkzeugkasten\nzum Nachschlagen: Setup, Bilder, Zotero, Hochschulstil, Diagramme, iFrames und Tutor, Widgets, GitHub Pages, Moodle ohne GitHub, Slides\n1–10\n\n\nKür — nach dem Workshop\neinen Kurs mit einem KI-Agenten bauen; öffentliches und internes Material trennen; das Skript in ILIAS oder Moodle einbinden\n11–13\n\n\n\nJeder Prompt steht in zwei Fassungen: für einen Chat (ChatGPT, Claude, Gemini, Academiccloud), aus dem Sie die Antwort kopieren, und für einen Agenten (Claude Desktop, Codex), der die Dateien selbst in Ihren Ordner schreibt. Alle Prompts gibt es auch als Textdatei.",
     "crumbs": [
       "<span class='chapter-number'>1</span>  <span class='chapter-title'>Willkommen</span>"
     ]

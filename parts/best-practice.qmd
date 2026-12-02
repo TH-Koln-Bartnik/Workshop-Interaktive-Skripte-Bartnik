@@ -1,6 +1,6 @@
 ---
 title: "Best-Practice Beispiele für visuelle Erklärungen"
-subtitle: "Links zur Inspiration vor dem Workshop"
+subtitle: "Links zur Inspiration"
 ---
 
 ::: th-color-bar
@@ -8,7 +8,7 @@ subtitle: "Links zur Inspiration vor dem Workshop"
 
 Die Galerie zeigt, was in meinen eigenen Skripten läuft. Diese Seite blickt nach außen: auf Simulationen, Animationen und interaktive Essays anderer Leute, die zeigen, wie eine gute visuelle Erklärung aussieht. Die Beispiele gehen drei Wege, und alle drei stehen Ihnen im Workshop offen. Man kann eine fertige Simulation ins eigene Skript **einbetten**, einen Gedankengang Schritt für Schritt **animieren** oder die Visualisierung von der KI **bauen lassen**.
 
-Schauen Sie sich vor dem Workshop zwei oder drei Beispiele an, die zu Ihrem Fach passen. Halten Sie bei einem davon fest, was die Lernenden darin *tun*, und bringen Sie eine Idee mit, die Sie auf Ihr eigenes Thema übertragen möchten.
+Schauen Sie sich zwei oder drei Beispiele an, die zu Ihrem Fach passen. Halten Sie bei einem davon fest, was die Lernenden darin *tun*, und notieren Sie eine Idee, die Sie auf Ihr eigenes Thema übertragen möchten.
 
 ::: {.callout-tip}
 ## Drei Fragen für den Blick auf jedes Beispiel

@@ -57,7 +57,7 @@ book:
     logo: images/th-koeln-logo.png
   chapters:
     - index.qmd
-    - part: "Teil 0 — Vorbereitung zu Hause"
+    - part: "Teil 0 — Vorbereitung"
       chapters:
         - parts/00-vorbereitung.qmd
         - parts/galerie.qmd
