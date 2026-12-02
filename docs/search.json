@@ -2301,5 +2301,26 @@
       "Teil 0 — Vorbereitung",
       "<span class='chapter-number'>4</span>  <span class='chapter-title'>Best-Practice Beispiele für visuelle Erklärungen</span>"
     ]
+  },
+  {
+    "objectID": "parts/best-practice.html#vorbilder",
+    "href": "parts/best-practice.html#vorbilder",
+    "title": "Best-Practice Beispiele für visuelle Erklärungen",
+    "section": "",
+    "text": "Lakens — Improving Your Statistical Inferences\nEin vollständiges Open-Access-Lehrbuch zur Statistik von Daniël Lakens (Eindhoven University of Technology) (Lakens, 2022). Jedes Kapitel endet mit interaktiven Fragen, die direkt im Text Rückmeldung geben; dazu kommen Code-Beispiele und Downloads als PDF und ePub. Maßstab für „so gut kann ein Skript werden“.\nZum Lehrbuch →\n\n\nBékés — Data Analysis with AI\nEin Kurs von Gábor Békés (Central European University) (Békés, 2025) mit Folien, Aufgaben, Fallstudien mit Daten und Code und einem Capstone-Projekt, dazu ein Mini-Kurs zu agentischer KI. Maßstab für „Skript plus Folien plus Code“, und ein Beispiel dafür, wie sich Datenanalyse und generative KI in einem Kurs verbinden.\nZum Kurs →\n\n\nHealy — Data Visualization\nEin Lehrbuch zur Datenvisualisierung mit R von Kieran Healy (Duke University) (Healy, 2018). Der gedruckte Band erschien bei Princeton University Press; den Buchtext gibt es zusätzlich frei im Netz, als Entwurfsfassung von 2018. Maßstab für „klassisches Lehrbuch im Web“.\nZum Lehrbuch →",
+    "crumbs": [
+      "Teil 0 — Vorbereitung",
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Best-Practice Beispiele für visuelle Erklärungen</span>"
+    ]
+  },
+  {
+    "objectID": "index.html#vorbilder",
+    "href": "index.html#vorbilder",
+    "title": "Interaktive Skripte mit KI erstellen",
+    "section": "Vorbilder",
+    "text": "Vorbilder\nWie weit ein Online-Skript tragen kann, zeigen drei frei zugängliche Vorbilder: Improving Your Statistical Inferences von Daniël Lakens, ein Statistik-Lehrbuch mit Quarto und interaktiven Fragen am Ende jedes Kapitels (Lakens, 2022); Data Analysis with AI von Gábor Békés, ein Kurs aus Folien, Aufgaben und Fallstudien mit Daten und Code (Békés, 2025); und Data Visualization von Kieran Healy, ein Lehrbuch zur Datenvisualisierung mit R (Healy, 2018). Mehr dazu und viele einzelne Simulationen und Animationen stehen bei den Best-Practice Beispielen.",
+    "crumbs": [
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>Willkommen</span>"
+    ]
   }
 ]

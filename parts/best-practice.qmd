@@ -17,7 +17,7 @@ Schauen Sie sich zwei oder drei Beispiele an, die zu Ihrem Fach passen. Halten S
 3. **Wo müssen sie vorher etwas vorhersagen?** Wer erst eine Vermutung äußert und sie dann prüft, lernt mehr als beim bloßen Herumprobieren [@fiorella2016].
 :::
 
-## Vorbilder: ganze Skripte im Web
+## Vorbilder: ganze Skripte im Web {#vorbilder}
 
 Bevor es um einzelne Simulationen geht, drei Beispiele dafür, wie weit ein ganzes Online-Skript tragen kann. Alle drei sind frei zugänglich, und das erste ist wie dieses Skript mit Quarto gebaut.
 
