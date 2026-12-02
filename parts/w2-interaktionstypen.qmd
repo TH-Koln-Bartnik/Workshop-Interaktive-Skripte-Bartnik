@@ -1,6 +1,6 @@
 ---
 title: "Block 2 — Was wirkt? Interaktionstypen und ihre Evidenz"
-subtitle: "20 Minuten · kann vorab zu Hause gelesen werden"
+subtitle: "Prinzipien und Palette · kann vorab zu Hause gelesen werden"
 ---
 
 ::: {.lernziel-box}
@@ -65,13 +65,13 @@ Die folgende Palette orientiert sich an den Inhaltstypen von H5P, einem freien B
 
 Zehn ausgearbeitete Spielideen mit Bauplan stehen im Werkzeugkasten in [Kapitel 7](05-iframes-tutor.qmd). Fertige Simulationen für Mathematik und Physik liefert PhET.
 
-## Mach mit — die KI wählen lassen (10 min)
+## Mach mit — die KI wählen lassen
 
 Der folgende Prompt gibt der KI die Zusammenfassung dieses Blocks als Grundlage mit. So stützen sich die Vorschläge auf die Studien oben und nicht auf das, was im Netz am häufigsten steht. Die Zusammenfassung liegt auch als [Textdatei](../downloads/interaktionstypen-forschung.md){download="interaktionstypen-forschung.md"} vor, falls Ihre KI keine Webseiten öffnen kann; dann laden Sie die Datei hoch.
 
 {{< include _prompts/p3-auswahl.md >}}
 
-Füllen Sie die eckigen Klammern aus, schicken Sie den Prompt ab und wählen Sie zwei Vorschläge. Notieren Sie sie: Sie bauen sie in [Block 3](w3-interaktionen.qmd).
+Füllen Sie die eckigen Klammern aus, schicken Sie den Prompt ab und wählen Sie zwei Vorschläge. Notieren Sie sie: Sie bauen sie in [Block 3](w3-interaktionen.qmd); in der Kurzfassung des Workshops holen Sie Block 3 nach dem Workshop nach.
 
 ## Was, wenn …
 

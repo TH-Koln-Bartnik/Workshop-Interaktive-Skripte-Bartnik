@@ -1,21 +1,21 @@
 ---
 title: "Block 1 — Das erste Spiel: von der Begriffsliste zum Memory"
-subtitle: "45 Minuten · Vorlage öffnen, Begriffe sammeln, Spiel bauen, einbauen"
+subtitle: "Vorlage öffnen, Begriffe sammeln, Spiel bauen, einbauen"
 ---
 
 ::: {.lernziel-box}
 #### Was Sie nach diesem Block können
 
 - die Starter-Vorlage öffnen, rendern und die vier wichtigen Stellen darin finden;
-- mit KI in zehn Minuten eine geprüfte Liste von Grundbegriffen Ihres Fachs erstellen;
+- mit KI eine geprüfte Liste von Grundbegriffen Ihres Fachs erstellen;
 - daraus ein Memory-Spiel bauen lassen und es in Ihre Lehreinheit einbauen.
 :::
 
 ## Worum es im Kern geht
 
-In diesem Block schreiben Sie keine Zeile Code. Die KI baut das Spiel, die Vorlage hat den Platz dafür schon reserviert, und Sie tauschen eine Datei aus. Nach 45 Minuten läuft in Ihrer eigenen Lehreinheit ein Spiel mit Ihren Fachbegriffen. Die Arbeit, die bleibt, ist die eigentlich didaktische: prüfen, ob die Begriffe stimmen und die Definitionen sich nicht gegenseitig verraten.
+In diesem Block schreiben Sie keine Zeile Code. Die KI baut das Spiel, die Vorlage hat den Platz dafür schon reserviert, und Sie tauschen eine Datei aus. Am Ende dieses Blocks läuft in Ihrer eigenen Lehreinheit ein Spiel mit Ihren Fachbegriffen. Die Arbeit, die bleibt, ist die eigentlich didaktische: prüfen, ob die Begriffe stimmen und die Definitionen sich nicht gegenseitig verraten.
 
-## Setup-Check: Läuft die Vorlage? (5 min) {#setup-check}
+## Setup-Check: Läuft die Vorlage? {#setup-check}
 
 Wer in Teil 0 den [Selbsttest](00-vorbereitung.qmd#selbsttest) bestanden hat, hat die Vorlage schon einmal gerendert. Alle anderen holen das jetzt nach:
 
@@ -25,7 +25,7 @@ Wer in Teil 0 den [Selbsttest](00-vorbereitung.qmd#selbsttest) bestanden hat, ha
 
 Im Browser erscheint eine Lehreinheit „Lernen mit Tests“ mit Vorab-Check, Memory, Zuordnungsspiel und Lern-Check. Die Vorschau bleibt offen und aktualisiert sich bei jedem Speichern.
 
-## Rundgang: vier Stellen (5 min)
+## Rundgang: vier Stellen
 
 Ein Quarto-Projekt ist wie ein Setzkasten in einer Druckerei: Jede Sorte Teil hat ihr Fach, und der Setzer greift blind hinein. Sie müssen nur vier Fächer kennen.
 
@@ -40,7 +40,7 @@ Ein Quarto-Projekt ist wie ein Setzkasten in einer Druckerei: Jede Sorte Teil ha
 
 Alles andere ist fertig eingerichtet. Die Datei `PROMPTS.md` enthält alle Prompts dieses Workshops zum Kopieren.
 
-## Schritt 1 — Grundbegriffe per Multiple Choice sammeln (10 min)
+## Schritt 1 — Grundbegriffe per Multiple Choice sammeln
 
 Die KI fragt Sie viermal per Multiple Choice nach Fach, Quelle, Niveau und Anzahl und baut daraus eine Tabelle. Sie tippen also kaum, sondern wählen. Haben Sie Vorlesungsfolien oder ein Skriptkapitel, wählen Sie bei der Quellenfrage die eigene Quelle: Dann kommen nur Begriffe vor, die Ihre Studierenden auch im Material finden.
 
@@ -58,7 +58,7 @@ Den Ordner der Starter-Vorlage verbinden (in Claude Desktop: *Ordner auswählen*
 
 **Prüfen, bevor es weitergeht (Discernment):** Lesen Sie jede Definition einmal so, wie es eine Studentin im ersten Semester täte. Stimmt sie fachlich? Verrät sie einen anderen Begriff? Steht bei Fundstelle „bitte prüfen“, haben Sie die Prüfung noch vor sich.
 
-## Schritt 2 — Das Memory bauen lassen (10 min)
+## Schritt 2 — Das Memory bauen lassen
 
 Der Prompt bestellt das Spiel wie einen Werkvertrag: Ziel, Material und die Kriterien, an denen Sie es abnehmen. Die technischen Kriterien sorgen dafür, dass das Spiel ohne Internet läuft, mit der Tastatur bedienbar ist und seine Höhe selbst an die Seite meldet, damit nichts abgeschnitten wird.
 
@@ -74,7 +74,7 @@ Der Agent speichert das Spiel selbst und rendert danach. Sie können Schritt 3 �
 {{< include _prompts/p2-memory-agent.md >}}
 :::
 
-## Schritt 3 — Einbauen und rendern (10 min, nur Chat-Weg)
+## Schritt 3 — Einbauen und rendern (nur Chat-Weg)
 
 1. Den Code aus der Antwort der KI kopieren (Knopf *Copy* oben rechts am Codeblock).
 2. In RStudio unten rechts im Reiter *Files* den Ordner `interactions/` öffnen und auf `spiel-01.html` klicken. Die Datei öffnet sich im Editor.

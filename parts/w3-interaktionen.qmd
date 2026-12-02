@@ -1,6 +1,6 @@
 ---
 title: "Block 3 — Fünf Ideen, zwei Interaktionen"
-subtitle: "45 Minuten · auswählen, Konzeptkarte, bauen lassen, testen"
+subtitle: "Auswählen, Konzeptkarte, bauen lassen, testen"
 ---
 
 ::: {.lernziel-box}
@@ -15,13 +15,13 @@ subtitle: "45 Minuten · auswählen, Konzeptkarte, bauen lassen, testen"
 
 Das Memory aus Block 1 übt Begriffe. Die meisten Lernziele verlangen mehr: Zusammenhänge erkennen, Fälle einordnen, Ergebnisse vorhersagen. Dafür wählen Sie jetzt zwei Interaktionen aus der [Palette in Block 2](w2-interaktionstypen.qmd#tbl-palette) und lassen sie bauen. Die KI programmiert, Sie entscheiden, was die Lernenden tun und welche Fehlvorstellung sichtbar werden soll. Interaktionen, bei denen Lernende etwas erzeugen oder begründen, fördern das Lernen stärker als bloßes Klicken [@chi2014].
 
-## Schritt 1 — Vorschläge holen (10 min)
+## Schritt 1 — Vorschläge holen
 
 Haben Sie den Auswahl-Prompt in Block 2 schon genutzt, nehmen Sie Ihre zwei Favoriten. Sonst jetzt:
 
 {{< include _prompts/p3-auswahl.md >}}
 
-## Schritt 2 — Die Konzeptkarte (10 min)
+## Schritt 2 — Die Konzeptkarte
 
 Eine Konzeptkarte ist der Bauplan in sechs Zeilen. Sie zwingt zu der Entscheidung, die keine KI für Sie treffen kann: Welchen Denkfehler sollen Ihre Studierenden an dieser Stelle machen dürfen, damit die Rückmeldung ihn auflöst?
 
@@ -38,7 +38,7 @@ Eine Konzeptkarte ist der Bauplan in sechs Zeilen. Sie zwingt zu der Entscheidun
 
 Rückmeldungen, die erklären, warum eine Antwort stimmt, wirken deutlich stärker als ein bloßes „richtig“ oder „falsch“ [@vanderkleij2015]. Das Feld *Rückmeldung* ist deshalb das wichtigste der Karte.
 
-## Schritt 3 — Bauen lassen und einbauen (15 min)
+## Schritt 3 — Bauen lassen und einbauen
 
 Die Vorlage hat zwei weitere Plätze: `spiel-02.html` im zweiten Abschnitt und `spiel-03.html` als Lern-Check am Ende. Ihre erste neue Interaktion kommt auf Platz 2. Passt die zweite eher als Abschlussübung, kommt sie auf Platz 3; sonst ergänzen Sie einen weiteren Platz (siehe *Variieren Sie*).
 
@@ -65,7 +65,7 @@ Sie sinken, weil sich die Fixkosten auf mehr Stück verteilen.
 :::
 ```
 
-## Schritt 4 — Testen wie eine Studentin (10 min)
+## Schritt 4 — Testen wie eine Studentin
 
 Spielen Sie Ihre Interaktion zweimal: einmal richtig, einmal absichtlich falsch. Dann tauschen Sie mit Ihrer Nachbarin und testen deren Spiel.
 

@@ -1,6 +1,6 @@
 ---
 title: "Block 5 — Feinschliff im Fließtext"
-subtitle: "90 Minuten · eigene Texte, eigene Bilder, echte Quellen, kritische Erstleserin"
+subtitle: "Eigene Texte, eigene Bilder, echte Quellen, kritische Erstleserin"
 ---
 
 ::: {.lernziel-box}
@@ -13,7 +13,7 @@ subtitle: "90 Minuten · eigene Texte, eigene Bilder, echte Quellen, kritische E
 
 ## Worum es im Kern geht
 
-Bis hierhin hat die KI viel gebaut. Jetzt wird die Einheit zu *Ihrer*: Sie schreiben die Abschnittstexte, tauschen die Platzhalterbilder aus und belegen jede Behauptung mit einer Quelle. Das ist die Arbeit, die sich nicht delegieren lässt, weil nur Sie wissen, was Ihre Studierenden an dieser Stelle brauchen. Planen Sie drei Runden zu je etwa 25 Minuten, eine pro Abschnitt, und am Ende 15 Minuten für die kritische Lektüre.
+Bis hierhin hat die KI viel gebaut. Jetzt wird die Einheit zu *Ihrer*: Sie schreiben die Abschnittstexte, tauschen die Platzhalterbilder aus und belegen jede Behauptung mit einer Quelle. Das ist die Arbeit, die sich nicht delegieren lässt, weil nur Sie wissen, was Ihre Studierenden an dieser Stelle brauchen. Arbeiten Sie Abschnitt für Abschnitt und heben Sie sich das Ende für die kritische Lektüre auf.
 
 ## Texte schreiben
 
@@ -52,7 +52,7 @@ Wer lieber klickt: In RStudio oben links auf *Visual* umschalten, dann *Insert �
 
 Jede Stelle, an der die KI in Block 4 `[QUELLE?]` geschrieben hat, bekommt jetzt eine echte Quelle oder wird gestrichen.
 
-## Die KI als kritische Erstleserin (15 min)
+## Die KI als kritische Erstleserin
 
 Zum Schluss liest eine KI Ihre Einheit so, wie es eine Studentin täte, die das Thema noch nicht kennt. Der [Reviewer-Prompt](../appendix/reviewer-prompt.qmd) im Anhang lässt sie Stolperstellen markieren statt reparieren. Fügen Sie den Inhalt von `lehreinheit.qmd` unten an den Prompt an, oder lassen Sie den Agenten die Datei direkt lesen. Entscheiden Sie dann selbst, welche Hinweise Sie übernehmen.
 

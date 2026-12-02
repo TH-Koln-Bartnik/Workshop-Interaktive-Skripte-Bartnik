@@ -1,32 +1,39 @@
 ---
-title: "Block 6 — Rundgang und Veröffentlichen"
-subtitle: "30–45 Minuten · zeigen, ausprobieren, optional online stellen"
+title: "Block 6 — Zusammenfassung und nächste Schritte"
+subtitle: "Was steht, was fehlt, wie die Einheit zu den Studierenden kommt"
 ---
 
 ::: {.lernziel-box}
 #### Was Sie nach diesem Block können
 
-- die Lehreinheit einer Kollegin ausprobieren und ihr eine nützliche Rückmeldung geben;
-- entscheiden, wie Ihre Einheit zu den Studierenden kommt: als Webseite, über das Lernmanagementsystem oder als Datei;
+- zusammenfassen, welche Bausteine Ihre Lehreinheit schon hat und welche noch fehlen;
+- zwischen GitHub Pages, Netlify und ILIAS/Moodle als Weg zu den Studierenden begründet wählen;
 - benennen, welche Kapitel des Werkzeugkastens Sie als Nächstes brauchen.
 :::
 
-## Rundgang (20 min)
+## Was Sie heute gebaut haben
 
-Lassen Sie Ihre Vorschau im Browser offen und tauschen Sie die Plätze. Jede Person spielt die Einheit einer anderen einmal durch, vom Vorab-Check bis zum Lern-Check, und hinterlässt drei Notizen: Wo habe ich gezögert? Welche Rückmeldung hat mir etwas erklärt? Was würde ich streichen?
+Auf Ihrem Rechner läuft eine Lehreinheit, die mit einem Spiel begann und jetzt einen Rahmen hat. In Block 1 hat die KI aus Ihren Grundbegriffen ein Memory gebaut; Sie haben die Begriffe geprüft und das Spiel mit einem Dateitausch eingebaut. Block 2 hat die Prinzipien geliefert, nach denen Sie weitere Interaktionen auswählen: abrufen, vorhersagen, begründen. In Block 4 hat die KI Szene, Vorab-Check, Lernziele, Kernaussagen und Lernfragen entworfen, und in Block 5 wurde die Einheit zu Ihrer, mit eigenen Texten, eigenen Bildern und Quellen aus Zotero. Die KI hat programmiert und entworfen; geprüft und entschieden haben Sie.
 
-## Veröffentlichen (optional, 20 min)
+## Drei Wege zu den Studierenden
 
-Wer fertig ist, stellt die Einheit online. Die Vorlage ist dafür schon eingerichtet: Sie schreibt die fertige Webseite in den Ordner `docs/`, und genau diesen Ordner kann GitHub Pages veröffentlichen. Die Schritte von *GitHub Desktop* bis zur Adresse Ihrer Seite stehen in [Kapitel 9](08-github-pages.qmd). Wer die Einheit lieber in Moodle oder ILIAS anbietet, findet die Wege in [Kapitel 13](13-lms-einbinden.qmd).
+Die fertige Webseite liegt nach dem Rendern im Ordner `docs/`. Diesen Ordner können Sie auf drei Wegen weitergeben.
 
-Vor dem Veröffentlichen: Alle gelben ERSETZEN-Kästen sind gelöscht, und jede Quelle ist geprüft. Der Ordner `material/` mit Ihrem Rohmaterial steht in der Datei `.gitignore` der Vorlage und wird deshalb nicht zu GitHub hochgeladen. Wer ihn umbenennt, muss den Eintrag dort anpassen.
+| Weg | Wie es geht | Passt, wenn … | Mehr dazu |
+|---|---|---|---|
+| **GitHub Pages** | `docs/` mit *GitHub Desktop* hochladen, in den Einstellungen des Repositorys Pages einschalten | das Skript öffentlich sein darf und Sie es im Semester laufend nachbessern; jede Fassung bleibt in der Versionsgeschichte | [Kapitel 9](08-github-pages.qmd) |
+| **Netlify** | den Ordner `docs/` per Drag-and-drop auf [Netlify Drop](https://app.netlify.com/drop){target="_blank"} ziehen; Sekunden später hat er eine Adresse | eine einzelne, fertige Lernanwendung schnell einen Link braucht; ohne Git, aber auch ohne Versionsgeschichte, und der kostenlose Tarif hat ein monatliches Kontingent ([Netlify, o. J.](https://docs.netlify.com/manage/accounts-and-billing/billing/billing-for-credit-based-plans/credit-based-pricing-plans/){target="_blank"}) | [Quarto-Anleitung](https://quarto.org/docs/publishing/netlify.html){target="_blank"} |
+| **ILIAS oder Moodle** | das gerenderte Skript als ZIP in den Kurs laden oder ein einzelnes Spiel als Datei einbinden | das Material nur für eingeschriebene Studierende sichtbar sein soll | [Kapitel 9b](09b-moodle-ohne-github.qmd), [Kapitel 13](13-lms-einbinden.qmd) |
 
-## Wie es weitergeht: der Werkzeugkasten
+: Drei Wege, die Lehreinheit zu veröffentlichen. {#tbl-wege}
 
-Die Kapitel 1 bis 10 im Werkzeugkasten vertiefen, was Sie heute in Kurzform gemacht haben.
+Vor jedem dieser Wege gilt: Alle gelben ERSETZEN-Kästen sind gelöscht, und jede Quelle ist geprüft. Der Ordner `material/` mit Ihrem Rohmaterial steht in der Datei `.gitignore` der Vorlage und landet deshalb nicht auf GitHub; bei Netlify und im Lernmanagementsystem laden Sie ohnehin nur `docs/` hoch.
+
+## Wie es weitergeht
 
 | Wenn Sie … | dann lesen Sie |
 |---|---|
+| zwei weitere Interaktionen mit einer Konzeptkarte planen und bauen wollen | [Block 3](w3-interaktionen.qmd) |
 | das Projekt von null aufbauen wollen | [Kapitel 2](02-setup.qmd) |
 | mit Tabellen und Bildgrößen arbeiten | [Kapitel 3](03b-bilder-tabellen.qmd) |
 | Zotero und Zitate vertiefen | [Kapitel 4](03a-uebersicht.qmd) |
@@ -34,7 +41,6 @@ Die Kapitel 1 bis 10 im Werkzeugkasten vertiefen, was Sie heute in Kurzform gema
 | interaktive Diagramme aus Daten bauen | [Kapitel 6](04-charts.qmd) |
 | H5P, PhET und einen KI-Tutor einbinden | [Kapitel 7](05-iframes-tutor.qmd) |
 | Widgets und Colab-Arbeitsblätter nutzen | [Kapitel 8](07-widgets-colab.qmd) |
-| das Skript ohne GitHub in Moodle stellen | [Kapitel 9b](09b-moodle-ohne-github.qmd) |
 | aus dem Skript Folien machen | [Kapitel 10](06-slides-optional.qmd) |
 | einen ganzen Kurs mit einem Agenten bauen | [Kapitel 11](11-kurs-mit-agent.qmd) |
 

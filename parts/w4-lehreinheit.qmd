@@ -1,6 +1,6 @@
 ---
 title: "Block 4 — Die Einheit rahmen: vom Vorab-Check zu den Lernfragen"
-subtitle: "45 Minuten · Szene, Einschätzungen, Lernziele, Kernaussagen und Lernfragen per KI"
+subtitle: "Szene, Einschätzungen, Lernziele, Kernaussagen und Lernfragen per KI"
 ---
 
 ::: {.lernziel-box}
@@ -28,7 +28,7 @@ Ihre Spiele stehen. Jetzt bekommt die Einheit ihren Rahmen. Die Vorlage folgt de
 
 Die Lernfragen am Ende folgen drei Stufen: *Wiederholen* fragt nach dem Stoff, *Anwenden* nach einem neuen Fall, *Beurteilen* nach einer Abwägung. So wächst der Anspruch von der Erinnerung zum Urteil.
 
-## Mach mit — die KI entwirft den Rahmen (20 min)
+## Mach mit — die KI entwirft den Rahmen
 
 ::: {.panel-tabset}
 ## Chat (jede KI)
@@ -48,7 +48,7 @@ Der Agent ersetzt die Blöcke direkt in `lehreinheit.qmd` und lässt Ihre Abschn
 2. **iFrame-Zeilen bleiben.** Die Zeilen mit `<iframe … src="interactions/spiel-0…">` fassen Sie nicht an.
 3. **Gelbe Kästen weg.** Löschen Sie jeden `::: ersetzen`-Block samt seinen beiden `:::`-Zeilen, sobald Sie ihn erledigt haben. Was gelb bleibt, ist noch offen.
 
-## Prüfen (10 min)
+## Prüfen
 
 Klicken Sie im Browser im Vorab-Check eine Einschätzung an und scrollen Sie zum passenden Prüfkasten: Dort muss Ihre Wahl wieder erscheinen. Dann lesen Sie Szene und Aussagen mit der Frage: Würde eine Studentin hier wirklich zögern? Eine Aussage, der alle sofort zustimmen, verschenkt den Vortest-Effekt. Jede Stelle, an der die KI `[QUELLE?]` geschrieben hat, belegen Sie in Block 5 mit einer echten Quelle oder streichen den Satz.
 

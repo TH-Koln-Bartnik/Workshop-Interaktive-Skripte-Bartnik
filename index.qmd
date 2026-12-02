@@ -36,21 +36,37 @@ Die Animation zeigt, welches Werkzeug welche Aufgabe übernimmt und in welcher P
 
 [Animation in eigenem Fenster öffnen ↗](interactions/workflow-animation.html){target="_blank"}
 
-## Ablauf
+## Kurzfassung: ein Vormittag
 
-Der Workshop beginnt mit einem Lernspiel, das nach 45 Minuten in Ihrer eigenen Lehreinheit läuft, und arbeitet sich von dort zur ganzen Einheit vor. Die KI übernimmt von Anfang an das Programmieren; Code von Hand schreiben Sie nicht. Alles läuft zunächst auf Ihrem eigenen Rechner. Die Dauern sind Richtwerte ohne Pausen.
+Die Kurzfassung läuft von 10:15 bis 13:00 Uhr und konzentriert sich auf den Kern: ein erstes Spiel, die Prinzipien dahinter, den Rahmen der Einheit und den Feinschliff. Block 3 entfällt; Sie holen ihn bei Bedarf nach dem Workshop nach. Block 6 ist ein kurzer Ausblick.
 
-| Teil | Dauer | Inhalt | Kapitel |
-|------------------|------------------|------------------------------|------------|
-| **Teil 0 — Vorbereitung zu Hause** | ca. 2–3 h, vor dem Workshop | Werkzeuge installieren, Starter-Vorlage einmal rendern (Selbsttest), Rohmaterial sammeln | [0](parts/00-vorbereitung.qmd), [Galerie](parts/galerie.qmd), [Best Practice](parts/best-practice.qmd) |
-| **Block 1 — Das erste Spiel** | 45 min | Vorlage öffnen, Grundbegriffe per Multiple Choice sammeln, Memory bauen lassen und einbauen | [Block 1](parts/w1-erstes-spiel.qmd) |
-| **Block 2 — Was wirkt?** | 20 min | Fünf Prinzipien und eine Palette von Interaktionstypen; KI schlägt passende Interaktionen vor | [Block 2](parts/w2-interaktionstypen.qmd) |
-| **Block 3 — Zwei Interaktionen** | 45 min | Konzeptkarte, zwei weitere Spiele bauen lassen, wie eine Studentin testen | [Block 3](parts/w3-interaktionen.qmd) |
-| **Block 4 — Die Einheit rahmen** | 45 min | Szene, Vorab-Check, Lernziele, Kernaussagen und Lernfragen per KI | [Block 4](parts/w4-lehreinheit.qmd) |
-| **Block 5 — Feinschliff** | 90 min | eigene Texte, Bilder tauschen, Zotero-Quellen, KI als kritische Erstleserin | [Block 5](parts/w5-feinschliff.qmd) |
-| **Block 6 — Rundgang** | 30–45 min | Einheiten gegenseitig testen, optional veröffentlichen | [Block 6](parts/w6-rundgang.qmd) |
-| **Werkzeugkasten** | zum Nachschlagen | Grundlagen und Vertiefungen: Setup, Bilder, Zotero, Hochschulstil, Diagramme, iFrames und Tutor, Widgets, GitHub Pages, Slides | 1–10 |
-| **Kür — nach dem Workshop** | nach Bedarf | einen Kurs mit einem KI-Agenten bauen; öffentliches und internes Material trennen; das Skript in ILIAS oder Moodle einbinden | 11–13 |
+| Uhrzeit | Block | Was Sie tun |
+|----------|--------------------|----------------------------------|
+| 10:15 | Begrüßung und [Block 1 — Das erste Spiel](parts/w1-erstes-spiel.qmd) | Vorlage öffnen, Grundbegriffe per KI sammeln, Memory bauen lassen und einbauen |
+| 11:00 | [Block 2 — Was wirkt?](parts/w2-interaktionstypen.qmd) | Fünf Prinzipien und die Palette der Interaktionstypen; KI schlägt passende Interaktionen vor |
+| 11:20 | Pause | |
+| 11:30 | [Block 4 — Die Einheit rahmen](parts/w4-lehreinheit.qmd) | Szene, Vorab-Check, Lernziele, Kernaussagen und Lernfragen per KI entwerfen und prüfen |
+| 12:10 | [Block 5 — Feinschliff](parts/w5-feinschliff.qmd) | einen Abschnitt in eigenen Worten, ein eigenes Bild, eine Zotero-Quelle; KI als kritische Erstleserin |
+| 12:45 | [Block 6 — Zusammenfassung und nächste Schritte](parts/w6-rundgang.qmd) | Rückblick, drei Wege der Veröffentlichung (GitHub Pages, Netlify, ILIAS/Moodle), Wegweiser in den Werkzeugkasten |
+| 13:00 | Ende | |
+
+: Ablauf der Kurzfassung. {#tbl-kurzfassung}
+
+## Ablauf der Gesamtfassung
+
+Der Workshop beginnt mit einem Lernspiel, das schon im ersten Block in Ihrer eigenen Lehreinheit läuft, und arbeitet sich von dort zur ganzen Einheit vor. Die KI übernimmt von Anfang an das Programmieren; Code von Hand schreiben Sie nicht. Alles läuft zunächst auf Ihrem eigenen Rechner.
+
+| Teil | Inhalt | Kapitel |
+|------------------|------------------------------|------------|
+| **Teil 0 — Vorbereitung zu Hause** | vor dem Workshop: Werkzeuge installieren, Starter-Vorlage einmal rendern (Selbsttest), Rohmaterial sammeln | [0](parts/00-vorbereitung.qmd), [Galerie](parts/galerie.qmd), [Best Practice](parts/best-practice.qmd) |
+| **Block 1 — Das erste Spiel** | Vorlage öffnen, Grundbegriffe per Multiple Choice sammeln, Memory bauen lassen und einbauen | [Block 1](parts/w1-erstes-spiel.qmd) |
+| **Block 2 — Was wirkt?** | Fünf Prinzipien und eine Palette von Interaktionstypen; KI schlägt passende Interaktionen vor | [Block 2](parts/w2-interaktionstypen.qmd) |
+| **Block 3 — Zwei Interaktionen** | Konzeptkarte, zwei weitere Spiele bauen lassen, wie eine Studentin testen | [Block 3](parts/w3-interaktionen.qmd) |
+| **Block 4 — Die Einheit rahmen** | Szene, Vorab-Check, Lernziele, Kernaussagen und Lernfragen per KI | [Block 4](parts/w4-lehreinheit.qmd) |
+| **Block 5 — Feinschliff** | eigene Texte, Bilder tauschen, Zotero-Quellen, KI als kritische Erstleserin | [Block 5](parts/w5-feinschliff.qmd) |
+| **Block 6 — Zusammenfassung und nächste Schritte** | Rückblick, Wege der Veröffentlichung, Wegweiser in den Werkzeugkasten | [Block 6](parts/w6-rundgang.qmd) |
+| **Werkzeugkasten** | zum Nachschlagen: Setup, Bilder, Zotero, Hochschulstil, Diagramme, iFrames und Tutor, Widgets, GitHub Pages, Moodle ohne GitHub, Slides | 1–10 |
+| **Kür — nach dem Workshop** | einen Kurs mit einem KI-Agenten bauen; öffentliches und internes Material trennen; das Skript in ILIAS oder Moodle einbinden | 11–13 |
 
 Jeder Prompt steht in zwei Fassungen: für einen **Chat** (ChatGPT, Claude, Gemini, Academiccloud), aus dem Sie die Antwort kopieren, und für einen **Agenten** (Claude Desktop, Codex), der die Dateien selbst in Ihren Ordner schreibt. Alle Prompts gibt es auch [als Textdatei](downloads/prompts-workshop.txt){download="prompts-workshop.txt"}.
 
