@@ -71,7 +71,7 @@ Der folgende Prompt gibt der KI die Zusammenfassung dieses Blocks als Grundlage 
 
 {{< include _prompts/p3-auswahl.md >}}
 
-Füllen Sie die eckigen Klammern aus, schicken Sie den Prompt ab und wählen Sie zwei Vorschläge. Notieren Sie sie: Sie bauen sie in [Block 3](w3-interaktionen.qmd); in der Kurzfassung des Workshops holen Sie Block 3 nach dem Workshop nach.
+Füllen Sie die eckigen Klammern aus, schicken Sie den Prompt ab und wählen Sie zwei Vorschläge. Notieren Sie sie: Bauen lassen Sie sie später nach demselben Muster wie das Memory in Block 1. Zehn ausgearbeitete Spielideen mit Bauplan stehen in [Kapitel 7](05-iframes-tutor.qmd).
 
 ## Was, wenn …
 

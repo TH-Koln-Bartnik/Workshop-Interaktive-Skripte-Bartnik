@@ -132,7 +132,7 @@ Sind alle drei Häkchen gesetzt, beginnt der Workshop für Sie mit dem kurzen [S
 - **Fünf bis zehn Literaturangaben** in einer Zotero-Sammlung
 :::
 
-Wer kein eigenes Material mitbringt, arbeitet mit einem vorbereiteten Beispielthema zum wissenschaftlichen Arbeiten. Die technischen Schritte sind identisch. Wer mag, liest [Block 2](w2-interaktionstypen.qmd) schon zu Hause; er dauert 20 Minuten und spart im Workshop Zeit für das Bauen.
+Wer kein eigenes Material mitbringt, arbeitet mit einem vorbereiteten Beispielthema zum wissenschaftlichen Arbeiten. Die technischen Schritte sind identisch. Wer mag, liest [Block 2](w2-interaktionstypen.qmd) schon zu Hause; das spart im Workshop Zeit für das Bauen.
 
 ## Wenn etwas hakt {#hakt}
 

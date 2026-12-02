@@ -38,16 +38,16 @@ Die Animation zeigt, welches Werkzeug welche Aufgabe übernimmt und in welcher P
 
 ## Kurzfassung: ein Vormittag
 
-Die Kurzfassung läuft von 10:15 bis 13:00 Uhr und konzentriert sich auf den Kern: ein erstes Spiel, die Prinzipien dahinter, den Rahmen der Einheit und den Feinschliff. Block 3 entfällt; Sie holen ihn bei Bedarf nach dem Workshop nach. Block 6 ist ein kurzer Ausblick.
+Die Kurzfassung läuft von 10:15 bis 13:00 Uhr und konzentriert sich auf den Kern: ein erstes Spiel, die Prinzipien dahinter, den Rahmen der Einheit und den Feinschliff. Block 5 ist ein kurzer Ausblick.
 
 | Uhrzeit | Block | Was Sie tun |
 |----------|--------------------|----------------------------------|
 | 10:15 | Begrüßung und [Block 1 — Das erste Spiel](parts/w1-erstes-spiel.qmd) | Vorlage öffnen, Grundbegriffe per KI sammeln, Memory bauen lassen und einbauen |
 | 11:00 | [Block 2 — Was wirkt?](parts/w2-interaktionstypen.qmd) | Fünf Prinzipien und die Palette der Interaktionstypen; KI schlägt passende Interaktionen vor |
 | 11:20 | Pause | |
-| 11:30 | [Block 4 — Die Einheit rahmen](parts/w4-lehreinheit.qmd) | Szene, Vorab-Check, Lernziele, Kernaussagen und Lernfragen per KI entwerfen und prüfen |
-| 12:10 | [Block 5 — Feinschliff](parts/w5-feinschliff.qmd) | einen Abschnitt in eigenen Worten, ein eigenes Bild, eine Zotero-Quelle; KI als kritische Erstleserin |
-| 12:45 | [Block 6 — Zusammenfassung und nächste Schritte](parts/w6-rundgang.qmd) | Rückblick, drei Wege der Veröffentlichung (GitHub Pages, Netlify, ILIAS/Moodle), Wegweiser in den Werkzeugkasten |
+| 11:30 | [Block 3 — Die Einheit rahmen](parts/w4-lehreinheit.qmd) | Szene, Vorab-Check, Lernziele, Kernaussagen und Lernfragen per KI entwerfen und prüfen |
+| 12:10 | [Block 4 — Feinschliff](parts/w5-feinschliff.qmd) | einen Abschnitt in eigenen Worten, ein eigenes Bild, eine Zotero-Quelle; KI als kritische Erstleserin |
+| 12:45 | [Block 5 — Zusammenfassung und nächste Schritte](parts/w6-rundgang.qmd) | Rückblick, drei Wege der Veröffentlichung (GitHub Pages, Netlify, ILIAS/Moodle), Wegweiser in den Werkzeugkasten |
 | 13:00 | Ende | |
 
 : Ablauf der Kurzfassung. {#tbl-kurzfassung}
@@ -61,10 +61,9 @@ Der Workshop beginnt mit einem Lernspiel, das schon im ersten Block in Ihrer eig
 | **Teil 0 — Vorbereitung zu Hause** | vor dem Workshop: Werkzeuge installieren, Starter-Vorlage einmal rendern (Selbsttest), Rohmaterial sammeln | [0](parts/00-vorbereitung.qmd), [Galerie](parts/galerie.qmd), [Best Practice](parts/best-practice.qmd) |
 | **Block 1 — Das erste Spiel** | Vorlage öffnen, Grundbegriffe per Multiple Choice sammeln, Memory bauen lassen und einbauen | [Block 1](parts/w1-erstes-spiel.qmd) |
 | **Block 2 — Was wirkt?** | Fünf Prinzipien und eine Palette von Interaktionstypen; KI schlägt passende Interaktionen vor | [Block 2](parts/w2-interaktionstypen.qmd) |
-| **Block 3 — Zwei Interaktionen** | Konzeptkarte, zwei weitere Spiele bauen lassen, wie eine Studentin testen | [Block 3](parts/w3-interaktionen.qmd) |
-| **Block 4 — Die Einheit rahmen** | Szene, Vorab-Check, Lernziele, Kernaussagen und Lernfragen per KI | [Block 4](parts/w4-lehreinheit.qmd) |
-| **Block 5 — Feinschliff** | eigene Texte, Bilder tauschen, Zotero-Quellen, KI als kritische Erstleserin | [Block 5](parts/w5-feinschliff.qmd) |
-| **Block 6 — Zusammenfassung und nächste Schritte** | Rückblick, Wege der Veröffentlichung, Wegweiser in den Werkzeugkasten | [Block 6](parts/w6-rundgang.qmd) |
+| **Block 3 — Die Einheit rahmen** | Szene, Vorab-Check, Lernziele, Kernaussagen und Lernfragen per KI | [Block 3](parts/w4-lehreinheit.qmd) |
+| **Block 4 — Feinschliff** | eigene Texte, Bilder tauschen, Zotero-Quellen, KI als kritische Erstleserin | [Block 4](parts/w5-feinschliff.qmd) |
+| **Block 5 — Zusammenfassung und nächste Schritte** | Rückblick, Wege der Veröffentlichung, Wegweiser in den Werkzeugkasten | [Block 5](parts/w6-rundgang.qmd) |
 | **Werkzeugkasten** | zum Nachschlagen: Setup, Bilder, Zotero, Hochschulstil, Diagramme, iFrames und Tutor, Widgets, GitHub Pages, Moodle ohne GitHub, Slides | 1–10 |
 | **Kür — nach dem Workshop** | einen Kurs mit einem KI-Agenten bauen; öffentliches und internes Material trennen; das Skript in ILIAS oder Moodle einbinden | 11–13 |
 

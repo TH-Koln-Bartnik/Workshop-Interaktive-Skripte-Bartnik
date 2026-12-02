@@ -1,5 +1,5 @@
 ---
-title: "Block 6 — Zusammenfassung und nächste Schritte"
+title: "Block 5 — Zusammenfassung und nächste Schritte"
 subtitle: "Was steht, was fehlt, wie die Einheit zu den Studierenden kommt"
 ---
 
@@ -13,7 +13,7 @@ subtitle: "Was steht, was fehlt, wie die Einheit zu den Studierenden kommt"
 
 ## Was Sie heute gebaut haben
 
-Auf Ihrem Rechner läuft eine Lehreinheit, die mit einem Spiel begann und jetzt einen Rahmen hat. In Block 1 hat die KI aus Ihren Grundbegriffen ein Memory gebaut; Sie haben die Begriffe geprüft und das Spiel mit einem Dateitausch eingebaut. Block 2 hat die Prinzipien geliefert, nach denen Sie weitere Interaktionen auswählen: abrufen, vorhersagen, begründen. In Block 4 hat die KI Szene, Vorab-Check, Lernziele, Kernaussagen und Lernfragen entworfen, und in Block 5 wurde die Einheit zu Ihrer, mit eigenen Texten, eigenen Bildern und Quellen aus Zotero. Die KI hat programmiert und entworfen; geprüft und entschieden haben Sie.
+Auf Ihrem Rechner läuft eine Lehreinheit, die mit einem Spiel begann und jetzt einen Rahmen hat. In Block 1 hat die KI aus Ihren Grundbegriffen ein Memory gebaut; Sie haben die Begriffe geprüft und das Spiel mit einem Dateitausch eingebaut. Block 2 hat die Prinzipien geliefert, nach denen Sie weitere Interaktionen auswählen: abrufen, vorhersagen, begründen. In Block 3 hat die KI Szene, Vorab-Check, Lernziele, Kernaussagen und Lernfragen entworfen, und in Block 4 wurde die Einheit zu Ihrer, mit eigenen Texten, eigenen Bildern und Quellen aus Zotero. Die KI hat programmiert und entworfen; geprüft und entschieden haben Sie.
 
 ## Drei Wege zu den Studierenden
 
@@ -33,7 +33,6 @@ Vor jedem dieser Wege gilt: Alle gelben ERSETZEN-Kästen sind gelöscht, und jed
 
 | Wenn Sie … | dann lesen Sie |
 |---|---|
-| zwei weitere Interaktionen mit einer Konzeptkarte planen und bauen wollen | [Block 3](w3-interaktionen.qmd) |
 | das Projekt von null aufbauen wollen | [Kapitel 2](02-setup.qmd) |
 | mit Tabellen und Bildgrößen arbeiten | [Kapitel 3](03b-bilder-tabellen.qmd) |
 | Zotero und Zitate vertiefen | [Kapitel 4](03a-uebersicht.qmd) |

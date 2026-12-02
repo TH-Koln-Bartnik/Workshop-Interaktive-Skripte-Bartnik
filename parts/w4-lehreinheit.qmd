@@ -1,5 +1,5 @@
 ---
-title: "Block 4 — Die Einheit rahmen: vom Vorab-Check zu den Lernfragen"
+title: "Block 3 — Die Einheit rahmen: vom Vorab-Check zu den Lernfragen"
 subtitle: "Szene, Einschätzungen, Lernziele, Kernaussagen und Lernfragen per KI"
 ---
 
@@ -50,7 +50,7 @@ Der Agent ersetzt die Blöcke direkt in `lehreinheit.qmd` und lässt Ihre Abschn
 
 ## Prüfen
 
-Klicken Sie im Browser im Vorab-Check eine Einschätzung an und scrollen Sie zum passenden Prüfkasten: Dort muss Ihre Wahl wieder erscheinen. Dann lesen Sie Szene und Aussagen mit der Frage: Würde eine Studentin hier wirklich zögern? Eine Aussage, der alle sofort zustimmen, verschenkt den Vortest-Effekt. Jede Stelle, an der die KI `[QUELLE?]` geschrieben hat, belegen Sie in Block 5 mit einer echten Quelle oder streichen den Satz.
+Klicken Sie im Browser im Vorab-Check eine Einschätzung an und scrollen Sie zum passenden Prüfkasten: Dort muss Ihre Wahl wieder erscheinen. Dann lesen Sie Szene und Aussagen mit der Frage: Würde eine Studentin hier wirklich zögern? Eine Aussage, der alle sofort zustimmen, verschenkt den Vortest-Effekt. Jede Stelle, an der die KI `[QUELLE?]` geschrieben hat, belegen Sie in Block 4 mit einer echten Quelle oder streichen den Satz.
 
 ## Was, wenn …
 

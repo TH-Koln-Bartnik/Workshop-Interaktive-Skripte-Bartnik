@@ -11,7 +11,6 @@ project:
     - parts/best-practice.qmd
     - parts/w1-erstes-spiel.qmd
     - parts/w2-interaktionstypen.qmd
-    - parts/w3-interaktionen.qmd
     - parts/w4-lehreinheit.qmd
     - parts/w5-feinschliff.qmd
     - parts/w6-rundgang.qmd
@@ -63,11 +62,10 @@ book:
         - parts/00-vorbereitung.qmd
         - parts/galerie.qmd
         - parts/best-practice.qmd
-    - part: "Workshop — KI-first in sechs Blöcken"
+    - part: "Workshop — KI-first in fünf Blöcken"
       chapters:
         - parts/w1-erstes-spiel.qmd
         - parts/w2-interaktionstypen.qmd
-        - parts/w3-interaktionen.qmd
         - parts/w4-lehreinheit.qmd
         - parts/w5-feinschliff.qmd
         - parts/w6-rundgang.qmd
