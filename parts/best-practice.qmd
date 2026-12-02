@@ -19,7 +19,7 @@ Schauen Sie sich zwei oder drei Beispiele an, die zu Ihrem Fach passen. Halten S
 
 ## Vorbilder: ganze Skripte im Web
 
-Bevor es um einzelne Simulationen geht, zwei Beispiele dafür, wie weit ein ganzes Online-Skript tragen kann. Beide sind frei zugänglich, und das erste ist wie dieses Skript mit Quarto gebaut.
+Bevor es um einzelne Simulationen geht, drei Beispiele dafür, wie weit ein ganzes Online-Skript tragen kann. Alle drei sind frei zugänglich, und das erste ist wie dieses Skript mit Quarto gebaut.
 
 ::::: benchmark-grid
 ::: benchmark-card
@@ -36,6 +36,14 @@ Ein vollständiges Open-Access-Lehrbuch zur Statistik von Daniël Lakens (Eindho
 Ein Kurs von Gábor Békés (Central European University) [@bekes2025] mit Folien, Aufgaben, Fallstudien mit Daten und Code und einem Capstone-Projekt, dazu ein Mini-Kurs zu agentischer KI. Maßstab für „Skript plus Folien plus Code“, und ein Beispiel dafür, wie sich Datenanalyse und generative KI in einem Kurs verbinden.
 
 [Zum Kurs →](https://gabors-data-analysis.com/ai-course/){target="_blank"}
+:::
+
+::: benchmark-card
+### Healy — Data Visualization
+
+Ein Lehrbuch zur Datenvisualisierung mit R von Kieran Healy (Duke University) [@healy2018]. Der gedruckte Band erschien bei Princeton University Press; den Buchtext gibt es zusätzlich frei im Netz, als Entwurfsfassung von 2018. Maßstab für „klassisches Lehrbuch im Web“.
+
+[Zum Lehrbuch →](https://socviz.co/){target="_blank"}
 :::
 :::::
 
