@@ -153,7 +153,7 @@
     "href": "parts/galerie.html",
     "title": "Galerie",
     "section": "",
-    "text": "1. Begriffe raten: Was ist ein Token, was ein Agent?\nDie ersten sechs Beispiele stammen aus meiner eigenen Lehre und laufen in gewöhnlichen Online-Skripten: als eingebettetes Spiel, als Animation, als Video oder als Link in ein Rechenblatt. Die Beispiele 7 und 8 hat Ethan Mollick vorgestellt; sie zeigen, was jenseits davon schon geht. Die Beispiele 9 und 10 stammen von anderen Autoren und stehen für Formate, die sich gerade ausbreiten: den interaktiven Aufsatz und das virtuelle Experiment. Bis auf den Aufsatz über Rechenzentren, dessen Entstehung nicht offengelegt ist, sind alle Beispiele mit generativer KI entstanden. Zusammen zeigen sie die Spannweite dessen, was Sie im Workshop für Ihr eigenes Fach bauen können. Schauen Sie bei jedem Beispiel weniger auf die Technik als auf die Frage, was die Lernenden tun, während sie es benutzen. Arbeiten anderer Autorinnen und Autoren, nach Fächern geordnet, finden Sie auf der nächsten Seite unter Best-Practice Beispiele für visuelle Erklärungen.\nEin Zuordnungsspiel aus dem Skript „KI als Hilfe zum Lehren und Lernen”: Begriffe aus der Welt der Sprachmodelle werden den passenden Definitionen zugeordnet, auf Wunsch im Level Fortgeschritten mit Agenten-Begriffen und einer Diagnose-Runde zu typischen Problemen. Wer rät und danach die Auflösung sieht, ruft Wissen ab, statt es nur wiederzuerkennen, und behält es dadurch länger (Roediger & Karpicke, 2006).\nSpiel im eigenen Fenster öffnen →",
+    "text": "1. Begriffe raten: Was ist ein Token, was ein Agent?\nDie ersten sieben Beispiele stammen aus meiner eigenen Lehre und laufen in gewöhnlichen Online-Skripten: als eingebettetes Spiel, als Animation, als Video, als Link in ein Rechenblatt oder als animierte Folienfolge. Die Beispiele 8 und 9 hat Ethan Mollick vorgestellt; sie zeigen, was jenseits davon schon geht. Die Beispiele 10 und 11 stammen von anderen Autoren und stehen für Formate, die sich gerade ausbreiten: den interaktiven Aufsatz und das virtuelle Experiment. Bis auf den Aufsatz über Rechenzentren, dessen Entstehung nicht offengelegt ist, sind alle Beispiele mit generativer KI entstanden. Zusammen zeigen sie die Spannweite dessen, was Sie im Workshop für Ihr eigenes Fach bauen können. Schauen Sie bei jedem Beispiel weniger auf die Technik als auf die Frage, was die Lernenden tun, während sie es benutzen. Arbeiten anderer Autorinnen und Autoren, nach Fächern geordnet, finden Sie auf der nächsten Seite unter Best-Practice Beispiele für visuelle Erklärungen.\nEin Zuordnungsspiel aus dem Skript „KI als Hilfe zum Lehren und Lernen”: Begriffe aus der Welt der Sprachmodelle werden den passenden Definitionen zugeordnet, auf Wunsch im Level Fortgeschritten mit Agenten-Begriffen und einer Diagnose-Runde zu typischen Problemen. Wer rät und danach die Auflösung sieht, ruft Wissen ab, statt es nur wiederzuerkennen, und behält es dadurch länger (Roediger & Karpicke, 2006).\nSpiel im eigenen Fenster öffnen →",
     "crumbs": [
       "Teil 0 — Vorbereitung",
       "<span class='chapter-number'>3</span>  <span class='chapter-title'>Galerie</span>"
@@ -218,8 +218,8 @@
     "objectID": "parts/galerie.html#ihr-beispiel-vom-workshop-tag",
     "href": "parts/galerie.html#ihr-beispiel-vom-workshop-tag",
     "title": "Galerie",
-    "section": "11. Ihr Beispiel vom Workshop-Tag",
-    "text": "11. Ihr Beispiel vom Workshop-Tag\n\n\n\n\n\n\nHinweisPlatzhalter\n\n\n\nHier erscheint nach dem Präsenz-Workshop, was die Teilnehmenden gebaut haben: Links auf die veröffentlichten Skripte und eine Auswahl der schönsten Interaktionen.",
+    "section": "12. Ihr Beispiel vom Workshop-Tag",
+    "text": "12. Ihr Beispiel vom Workshop-Tag\n\n\n\n\n\n\nHinweisPlatzhalter\n\n\n\nHier erscheint nach dem Präsenz-Workshop, was die Teilnehmenden gebaut haben: Links auf die veröffentlichten Skripte und eine Auswahl der schönsten Interaktionen.",
     "crumbs": [
       "Teil 0 — Vorbereitung",
       "<span class='chapter-number'>3</span>  <span class='chapter-title'>Galerie</span>"
@@ -230,7 +230,7 @@
     "href": "parts/galerie.html#quellen",
     "title": "Galerie",
     "section": "Quellen",
-    "text": "Quellen\n\n\nFiorella, L., & Mayer, R. E. (2016). Eight Ways to Promote Generative Learning. Educational Psychology Review, 28(4), 717–741. https://doi.org/10.1007/s10648-015-9348-9\n\n\nMollick, E. (2026). The Overhang. One Useful Thing. https://www.oneusefulthing.org/p/the-overhang\n\n\nRoediger, H. L., & Karpicke, J. D. (2006). Test-Enhanced Learning: Taking Memory Tests Improves Long-Term Retention. Psychological Science, 17(3), 249–255. https://doi.org/10.1111/j.1467-9280.2006.01693.x\n\n\nWillingham, D. T. (2009). Why Don’t Students Like School? A Cognitive Scientist Answers Questions About How the Mind Works and What It Means for the Classroom. Jossey-Bass.",
+    "text": "Quellen\n\n\nAdesope, O. O., Trevisan, D. A., & Sundararajan, N. (2017). Rethinking the Use of Tests: A Meta-Analysis of Practice Testing. Review of Educational Research, 87(3), 659–701. https://doi.org/10.3102/0034654316689306\n\n\nCepeda, N. J., Pashler, H., Vul, E., Wixted, J. T., & Rohrer, D. (2006). Distributed practice in verbal recall tasks: A review and quantitative synthesis. Psychological Bulletin, 132(3), 354–380. https://doi.org/10.1037/0033-2909.132.3.354\n\n\nFiorella, L., & Mayer, R. E. (2016). Eight Ways to Promote Generative Learning. Educational Psychology Review, 28(4), 717–741. https://doi.org/10.1007/s10648-015-9348-9\n\n\nMollick, E. (2026). The Overhang. One Useful Thing. https://www.oneusefulthing.org/p/the-overhang\n\n\nPloetzner, R., Berney, S., & Bétrancourt, M. (2021). When learning from animations is more successful than learning from static pictures: Learning the specifics of change. Instructional Science, 49, 497–514. https://doi.org/10.1007/s11251-021-09541-w\n\n\nRoediger, H. L., & Karpicke, J. D. (2006). Test-Enhanced Learning: Taking Memory Tests Improves Long-Term Retention. Psychological Science, 17(3), 249–255. https://doi.org/10.1111/j.1467-9280.2006.01693.x\n\n\nWillingham, D. T. (2009). Why Don’t Students Like School? A Cognitive Scientist Answers Questions About How the Mind Works and What It Means for the Classroom. Jossey-Bass.",
     "crumbs": [
       "Teil 0 — Vorbereitung",
       "<span class='chapter-number'>3</span>  <span class='chapter-title'>Galerie</span>"
@@ -2110,8 +2110,8 @@
     "objectID": "parts/galerie.html#umberto-ecos-bibliothek-in-3d",
     "href": "parts/galerie.html#umberto-ecos-bibliothek-in-3d",
     "title": "Galerie",
-    "section": "7. Umberto Ecos Bibliothek in 3D",
-    "text": "7. Umberto Ecos Bibliothek in 3D\nOhne Grundriss rekonstruierte Claude Fable 5.1 Ecos Mailänder Bibliothek aus rund einem Dutzend Filmen, den Regalfotos der Stiftung und zwei Bibliothekskatalogen. Das Modell las Buchrücken Bild für Bild, identifizierte etwa 5.000 Bücher und verteilte sie auf die Regalplätze. Man geht durch die Räume, klickt Bücher an, färbt die Regale nach Sprache, Jahrhundert oder Fachgebiet und folgt Führungen in Ecos eigenen Worten. Didaktisch bemerkenswert: Jedes Buch trägt eine Angabe, wie sicher seine Zuordnung ist. Die Rekonstruktion legt ihre eigene Unsicherheit offen. Ethan Mollick (Wharton School) nutzt das Projekt, um eine Lücke zu beschreiben: Die aktuellen Modelle können weit mehr, als die meisten Menschen ihnen abverlangen, und so etwas hätte früher Wochen menschlicher Arbeit gekostet (Mollick, 2026). Den größten Nutzen ziehen nach seiner Beobachtung diejenigen, die Fachwissen, Urteilsvermögen und Eigeninitiative mitbringen; genau das bringen Lehrende mit. Im Fenster unten bewegen Sie sich mit Maus und Tastatur, auf einem Rechner geht das am besten.\n\n\nBibliothek im eigenen Fenster öffnen →",
+    "section": "8. Umberto Ecos Bibliothek in 3D",
+    "text": "8. Umberto Ecos Bibliothek in 3D\nOhne Grundriss rekonstruierte Claude Fable 5.1 Ecos Mailänder Bibliothek aus rund einem Dutzend Filmen, den Regalfotos der Stiftung und zwei Bibliothekskatalogen. Das Modell las Buchrücken Bild für Bild, identifizierte etwa 5.000 Bücher und verteilte sie auf die Regalplätze. Man geht durch die Räume, klickt Bücher an, färbt die Regale nach Sprache, Jahrhundert oder Fachgebiet und folgt Führungen in Ecos eigenen Worten. Didaktisch bemerkenswert: Jedes Buch trägt eine Angabe, wie sicher seine Zuordnung ist. Die Rekonstruktion legt ihre eigene Unsicherheit offen. Ethan Mollick (Wharton School) nutzt das Projekt, um eine Lücke zu beschreiben: Die aktuellen Modelle können weit mehr, als die meisten Menschen ihnen abverlangen, und so etwas hätte früher Wochen menschlicher Arbeit gekostet (Mollick, 2026). Den größten Nutzen ziehen nach seiner Beobachtung diejenigen, die Fachwissen, Urteilsvermögen und Eigeninitiative mitbringen; genau das bringen Lehrende mit. Im Fenster unten bewegen Sie sich mit Maus und Tastatur, auf einem Rechner geht das am besten.\n\n\nBibliothek im eigenen Fenster öffnen →",
     "crumbs": [
       "Teil 0 — Vorbereitung",
       "<span class='chapter-number'>3</span>  <span class='chapter-title'>Galerie</span>"
@@ -2121,8 +2121,8 @@
     "objectID": "parts/galerie.html#zork-als-3d-spiel",
     "href": "parts/galerie.html#zork-als-3d-spiel",
     "title": "Galerie",
-    "section": "8. Zork als 3D-Spiel",
-    "text": "8. Zork als 3D-Spiel\nZork I ist ein reines Text-Abenteuer von 1977: Man tippt „go north” und liest, was passiert. Ethan Mollick ließ GPT-6 Astra daraus ein begehbares 3D-Spiel im Browser machen (Mollick, 2026). Weil das Original keine einzige Grafik hat, musste das Modell die ganze Bildwelt selbst entwerfen und Textszenen wie den Kampf mit dem Troll in Action-Sequenzen übersetzen. Das Beispiel zeigt, wie viel Übersetzungsarbeit zwischen Medien ein Modell inzwischen selbständig leistet, einschließlich vieler Gestaltungsentscheidungen, die früher ein Mensch hätte treffen müssen. Die Seite verbietet das Einbetten in andere Websites; das Spiel öffnet sich deshalb in einem eigenen Fenster.\nSpiel starten →",
+    "section": "9. Zork als 3D-Spiel",
+    "text": "9. Zork als 3D-Spiel\nZork I ist ein reines Text-Abenteuer von 1977: Man tippt „go north” und liest, was passiert. Ethan Mollick ließ GPT-6 Astra daraus ein begehbares 3D-Spiel im Browser machen (Mollick, 2026). Weil das Original keine einzige Grafik hat, musste das Modell die ganze Bildwelt selbst entwerfen und Textszenen wie den Kampf mit dem Troll in Action-Sequenzen übersetzen. Das Beispiel zeigt, wie viel Übersetzungsarbeit zwischen Medien ein Modell inzwischen selbständig leistet, einschließlich vieler Gestaltungsentscheidungen, die früher ein Mensch hätte treffen müssen. Die Seite verbietet das Einbetten in andere Websites; das Spiel öffnet sich deshalb in einem eigenen Fenster.\nSpiel starten →",
     "crumbs": [
       "Teil 0 — Vorbereitung",
       "<span class='chapter-number'>3</span>  <span class='chapter-title'>Galerie</span>"
@@ -2132,8 +2132,8 @@
     "objectID": "parts/galerie.html#interaktiver-aufsatz-was-steckt-in-einem-rechenzentrum",
     "href": "parts/galerie.html#interaktiver-aufsatz-was-steckt-in-einem-rechenzentrum",
     "title": "Galerie",
-    "section": "9. Interaktiver Aufsatz: Was steckt in einem Rechenzentrum?",
-    "text": "9. Interaktiver Aufsatz: Was steckt in einem Rechenzentrum?\nThe state of data centers (Wondering, 2026) baut beim Scrollen ein KI-Rechenzentrum in 3D auf, Bauteil für Bauteil: Standort und Netzanschluss, Stromversorgung, Kühlung und Wasser, Racks und Glasfaser, dann die Kosten für Anwohner und Umwelt. Der Text führt, die Szene wächst mit. An zwei Stellen greifen die Lesenden selbst ein: Ein Knopf schickt eine Frage durchs System, Schalter verändern die Anlage. 112 nummerierte Quellen belegen die Zahlen. Ob KI beim Bau geholfen hat, sagt die Seite nicht. Mit der Quarto-Erweiterung Closeread lässt sich das Format ohne Webentwicklung nachbauen; weitere Beispiele stehen unter Interaktive Aufsätze. Scrollen Sie im Fenster unten, um die Szene wachsen zu lassen.\n\n\nAufsatz im eigenen Fenster öffnen →",
+    "section": "10. Interaktiver Aufsatz: Was steckt in einem Rechenzentrum?",
+    "text": "10. Interaktiver Aufsatz: Was steckt in einem Rechenzentrum?\nThe state of data centers (Wondering, 2026) baut beim Scrollen ein KI-Rechenzentrum in 3D auf, Bauteil für Bauteil: Standort und Netzanschluss, Stromversorgung, Kühlung und Wasser, Racks und Glasfaser, dann die Kosten für Anwohner und Umwelt. Der Text führt, die Szene wächst mit. An zwei Stellen greifen die Lesenden selbst ein: Ein Knopf schickt eine Frage durchs System, Schalter verändern die Anlage. 112 nummerierte Quellen belegen die Zahlen. Ob KI beim Bau geholfen hat, sagt die Seite nicht. Mit der Quarto-Erweiterung Closeread lässt sich das Format ohne Webentwicklung nachbauen; weitere Beispiele stehen unter Interaktive Aufsätze. Scrollen Sie im Fenster unten, um die Szene wachsen zu lassen.\n\n\nAufsatz im eigenen Fenster öffnen →",
     "crumbs": [
       "Teil 0 — Vorbereitung",
       "<span class='chapter-number'>3</span>  <span class='chapter-title'>Galerie</span>"
@@ -2143,8 +2143,8 @@
     "objectID": "parts/galerie.html#virtuelles-experiment-elektrotechnik-auf-der-werkbank",
     "href": "parts/galerie.html#virtuelles-experiment-elektrotechnik-auf-der-werkbank",
     "title": "Galerie",
-    "section": "10. Virtuelles Experiment: Elektrotechnik auf der Werkbank",
-    "text": "10. Virtuelles Experiment: Elektrotechnik auf der Werkbank\nElectronics 101 (Dilum Sanjaya, 2026) ist ein Einführungskurs in die Elektronik mit 68 Lektionen in zehn Modulen, vom ohmschen Gesetz über Spannungsteiler und Kondensatoren bis zu Transistoren und Logikgattern. Jede Lektion ist ein kleiner Versuch auf einer 3D-Werkbank, die man drehen und zoomen kann. Derselbe Aufbau erscheint als Schaltplan und als Steckbrett, und vier Reiter trennen Überblick, Bauteile, Schaltung und Mathematik. Der Autor, ein Software-Entwickler, hat den Kurs nach eigener Aussage mit Claude Opus 5.5 gebaut. Ein einzelnes Experiment dieser Art liegt im Workshop in Reichweite, ein ganzer Kurs nicht. Weitere Beispiele aus anderen Fächern stehen unter Virtuelle Experimente.\n\n\nWerkbank im eigenen Fenster öffnen →",
+    "section": "11. Virtuelles Experiment: Elektrotechnik auf der Werkbank",
+    "text": "11. Virtuelles Experiment: Elektrotechnik auf der Werkbank\nElectronics 101 (Dilum Sanjaya, 2026) ist ein Einführungskurs in die Elektronik mit 68 Lektionen in zehn Modulen, vom ohmschen Gesetz über Spannungsteiler und Kondensatoren bis zu Transistoren und Logikgattern. Jede Lektion ist ein kleiner Versuch auf einer 3D-Werkbank, die man drehen und zoomen kann. Derselbe Aufbau erscheint als Schaltplan und als Steckbrett, und vier Reiter trennen Überblick, Bauteile, Schaltung und Mathematik. Der Autor, ein Software-Entwickler, hat den Kurs nach eigener Aussage mit Claude Opus 5.5 gebaut. Ein einzelnes Experiment dieser Art liegt im Workshop in Reichweite, ein ganzer Kurs nicht. Weitere Beispiele aus anderen Fächern stehen unter Virtuelle Experimente.\n\n\nWerkbank im eigenen Fenster öffnen →",
     "crumbs": [
       "Teil 0 — Vorbereitung",
       "<span class='chapter-number'>3</span>  <span class='chapter-title'>Galerie</span>"
@@ -2289,6 +2289,17 @@
     "crumbs": [
       "Workshop — KI-first in fünf Blöcken",
       "<span class='chapter-number'>9</span>  <span class='chapter-title'>Block 5 — Zusammenfassung und nächste Schritte</span>"
+    ]
+  },
+  {
+    "objectID": "parts/galerie.html#animierte-folien-wie-lernmechanismen-wirken",
+    "href": "parts/galerie.html#animierte-folien-wie-lernmechanismen-wirken",
+    "title": "Galerie",
+    "section": "7. Animierte Folien: Wie Lernmechanismen wirken",
+    "text": "7. Animierte Folien: Wie Lernmechanismen wirken\nZwei Folienfolgen zum Kapitel Lernmechanismen meines Lehrbuchs, gebaut mit Manim. Manim ist eine Python-Bibliothek, in der man eine Animation als Programmcode beschreibt, statt sie zu zeichnen; der Rechner filmt das Drehbuch danach ab. Manim Slides schneidet diesen Film an Haltepunkten, sodass man ihn im Browser Klick für Klick weiterschaltet wie eine gewöhnliche Präsentation. Die erste Folge zeigt, warum vier auf knapp zwei Wochen verteilte Lerneinheiten mehr im Gedächtnis lassen als vier Einheiten am selben Tag (Cepeda et al., 2006). Die zweite übersetzt die Effektstärke des Testing-Effekts, g = 0,51 (Adesope et al., 2017), in zwei Glockenkurven, die auseinanderrücken: Die mittlere Person mit Abrufübungen liegt dann vor 69 % der Lesegruppe, und doch überlappen sich beide Gruppen zu 80 %. Beide Folgen halten vor der entscheidenden Bewegung an und stellen eine Vorhersagefrage; erst danach läuft die Animation. Diese Form lohnt sich, wenn die Art einer Veränderung selbst der Lernstoff ist, etwa wie eine Kurve abflacht oder eine Verteilung wandert (Ploetzner et al., 2021). Für Begriffe, Listen und Argumente bleibt das Standbild die bessere Wahl. Den Code hat Claude Opus 5.5 geschrieben; Annahmen und Quellen stehen in der Fußzeile jeder Folie. Die Kurven der ersten Folge stammen aus einem vereinfachten Modell, nicht aus Messdaten.\n\n\n\n\n\n\nTippSo bedienen Sie die Folien\n\n\n\nKlicken Sie in das Fenster und schalten Sie mit der Leertaste oder den Pfeiltasten weiter. Die Folien laden ihre Präsentationstechnik beim Öffnen aus dem Internet; ohne Netz bleibt das Fenster leer.\n\n\na) Vergessenskurve: Gleicher Aufwand, verteilt oder am Stück?\n\n\nFolien im eigenen Fenster öffnen → · Python-Code herunterladen\nb) Testing-Effekt: Was heißt g = 0,51 für eine einzelne Person?\n\n\nFolien im eigenen Fenster öffnen → · Python-Code herunterladen\nWo sich Manim sonst noch eignet und wer es in der Lehre einsetzt, steht unter Animation: Schritt für Schritt herleiten.",
+    "crumbs": [
+      "Teil 0 — Vorbereitung",
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Galerie</span>"
     ]
   }
 ]
