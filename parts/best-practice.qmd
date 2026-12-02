@@ -17,6 +17,28 @@ Schauen Sie sich zwei oder drei Beispiele an, die zu Ihrem Fach passen. Halten S
 3. **Wo müssen sie vorher etwas vorhersagen?** Wer erst eine Vermutung äußert und sie dann prüft, lernt mehr als beim bloßen Herumprobieren [@fiorella2016].
 :::
 
+## Vorbilder: ganze Skripte im Web
+
+Bevor es um einzelne Simulationen geht, zwei Beispiele dafür, wie weit ein ganzes Online-Skript tragen kann. Beide sind frei zugänglich, und das erste ist wie dieses Skript mit Quarto gebaut.
+
+::::: benchmark-grid
+::: benchmark-card
+### Lakens — Improving Your Statistical Inferences
+
+Ein vollständiges Open-Access-Lehrbuch zur Statistik von Daniël Lakens (Eindhoven University of Technology) [@lakens2022]. Jedes Kapitel endet mit interaktiven Fragen, die direkt im Text Rückmeldung geben; dazu kommen Code-Beispiele und Downloads als PDF und ePub. Maßstab für „so gut kann ein Skript werden“.
+
+[Zum Lehrbuch →](https://lakens.github.io/statistical_inferences/){target="_blank"}
+:::
+
+::: benchmark-card
+### Békés — Data Analysis with AI
+
+Ein Kurs von Gábor Békés (Central European University) [@bekes2025] mit Folien, Aufgaben, Fallstudien mit Daten und Code und einem Capstone-Projekt, dazu ein Mini-Kurs zu agentischer KI. Maßstab für „Skript plus Folien plus Code“, und ein Beispiel dafür, wie sich Datenanalyse und generative KI in einem Kurs verbinden.
+
+[Zum Kurs →](https://gabors-data-analysis.com/ai-course/){target="_blank"}
+:::
+:::::
+
 ## 1. Mathematik und Statistik
 
 **PhET-Simulationen (University of Colorado Boulder).** Das sind fertige, didaktisch erforschte Simulationen [@wieman2008phet], alle auf Deutsch und per iFrame einbettbar. Ein iFrame ist ein Fenster in der eigenen Seite, das eine fremde Website zeigt. Für die nicht-kommerzielle Lehre ist die Nutzung frei, solange PhET genannt wird. Die Links unten sind auf eine Version festgelegt, damit sich eine Simulation nicht unbemerkt ändert.
